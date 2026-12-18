@@ -1,0 +1,10 @@
+# Analysis and figures (no training): numpy, pandas, scipy, matplotlib
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+# Full rerun (Kaggle CPU session; the run used torch 2.11 and the PennyLane version Kaggle installed on 17-18 Dec 2026)
+torch>=2.2
+torchvision>=0.17
+scikit-learn>=1.3
+pennylane>=0.38

@@ -1,0 +1,36 @@
+{
+ "start": "2026-12-18 01:33:24",
+ "smoke": false,
+ "torch": "2.11.0+cpu",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "cpu_count": 4,
+ "backbone_device": "cpu",
+ "pennylane_max_diff": 3.066506625293286e-07,
+ "ketgpt": {
+  "source": "pennylane qml.data.load('ketgpt')",
+  "pennylane": "0.45.1",
+  "library_size": 1000,
+  "eligible": 4,
+  "n_8qubit": 16,
+  "n_8qubit_params_ok": 4,
+  "n_8qubit_gates_ok": 9,
+  "pool_others_planned": 6,
+  "pool_others_used": 2,
+  "pool_others_available": 2,
+  "pennylane_ket_max_diff": 2.506727443396528e-06,
+  "dropped_ops": {}
+ },
+ "end": "2026-12-18 05:38:19",
+ "hours": 4.082229827576214
+}

@@ -1,0 +1,477 @@
+01:33:23 [0.00h] SMOKE=False OUT=/kaggle/working/results backbone device=cpu torch=2.11.0+cpu
+01:33:43 [0.01h] PennyLane 0.45.1 check: max |diff| = 3.07e-07
+01:48:33 [0.25h] KetGPT library 1000: 16 with 8 qubits, 4 of them with 10-80 params, 9 with <= 150 gates; eligible 4: [22, 160, 180, 442]
+01:48:33 [0.25h] DEVIATION: only 2 eligible circuits besides #160/#180 (planned 6); every seed's pool uses all of them: [22, 442]
+01:48:35 [0.25h] KetGPT check vs PennyLane (4 circuits): max |diff| = 2.51e-06
+01:48:35 [0.25h] KetGPT #160: qubits 8, params 10, gates 9, ops ['U2', 'Hadamard', 'U2', 'Hadamard', 'U2', 'Hadamard', 'U2', 'U2', 'Hadamard']
+01:48:35 [0.25h] KetGPT #180: qubits 8, params 58, gates 49, ops ['U2', 'U2', 'U2', 'Hadamard', 'U2', 'Hadamard', 'U2', 'U2', 'Hadamard', 'U2', 'Hadamard', 'U2', 'Hadamard', 'Hadamard', 'U2', 'Hadamard', 'U2', 'Hadamard', 'Hadamard', 'Hadamard', 'Hadamard', 'U2', 'U2', 'Hadamard', 'U2', 'U2', 'U2', 'Hadamard', 'U2', 'U2', 'Hadamard', 'Hadamard', 'U2', 'U2', 'U2', 'Hadamard', 'Hadamard', 'Hadamard', 'CZ', 'U2', 'U2', 'U2', 'U2', 'U2', 'U2', 'U2', 'Hadamard', 'U2', 'U2']
+01:48:35 [0.25h] KetGPT: library 1000, eligible 4, used 4
+01:48:47 [0.26h] extracting 20000 train-pool + 10000 test features on cpu
+01:48:53 [0.26h]   extract 0/20000
+01:50:34 [0.29h]   extract 2560/20000
+01:52:16 [0.31h]   extract 5120/20000
+01:54:01 [0.34h]   extract 7680/20000
+01:55:46 [0.37h]   extract 10240/20000
+01:57:30 [0.40h]   extract 12800/20000
+01:59:15 [0.43h]   extract 15360/20000
+02:00:59 [0.46h]   extract 17920/20000
+02:02:25 [0.48h]   extract 0/10000
+02:04:11 [0.51h]   extract 2560/10000
+02:05:57 [0.54h]   extract 5120/10000
+02:07:43 [0.57h]   extract 7680/10000
+02:09:14 [0.60h] features: train pool (20000, 512), test (10000, 512)
+02:09:14 [0.60h] ===== seed 0 =====
+02:09:14 [0.60h]   -- QSTAR v2 protocol arm, seed 0
+02:09:20 [0.60h]   QS-Linear test 84.15   QS-MLP8 test 83.81  (2s, 3s)
+02:09:55 [0.61h]   KetGPT-160               val  83.73  test@100  84.08  exact  84.20  (33s)
+02:11:47 [0.64h]   KetGPT-180               val  82.53  test@100  84.06  exact  84.26  (103s)
+02:13:06 [0.66h]   KetGPT-442               val  79.20  test@100  79.28  exact  79.73  (72s)
+02:16:06 [0.71h]   KetGPT-22                val  79.60  test@100  79.98  exact  80.47  (159s)
+02:16:46 [0.72h]   KetGPT-160-shottrain     val  82.93  test@100  84.11  exact  84.23  (37s)
+02:16:46 [0.72h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160
+02:16:48 [0.72h]   Linear                 val  81.47  test  82.74  (1s)
+02:16:50 [0.72h]   MLP-16                 val  80.80  test  81.49  (1s)
+02:16:56 [0.73h]   QTL-q4-L1              val  19.47  test  19.03  (6s)
+02:17:06 [0.73h]   QTL-q4-L2              val  22.40  test  21.97  (10s)
+02:17:23 [0.73h]   QTL-q4-L4              val  40.27  test  41.27  (17s)
+02:17:33 [0.74h]   QTL-q6-L1              val  30.67  test  30.88  (10s)
+02:17:49 [0.74h]   QTL-q6-L2              val  55.60  test  56.46  (15s)
+02:18:15 [0.75h]   QTL-q6-L4              val  59.33  test  59.54  (26s)
+02:18:30 [0.75h]   QTL-q8-L1              val  22.80  test  22.76  (14s)
+02:18:53 [0.76h]   QTL-q8-L2              val  56.13  test  57.50  (23s)
+02:19:34 [0.77h]   QTL-q8-L4              val  64.80  test  64.50  (39s)
+02:19:54 [0.78h]   AutoQ-main-0           val  78.93  test  80.59  (18s)
+02:20:19 [0.78h]   AutoQ-main-1           val  57.20  test  59.10  (24s)
+02:20:37 [0.79h]   AutoQ-main-2           val  77.73  test  78.05  (17s)
+02:21:23 [0.80h]   AutoQ-main-3           val  66.27  test  66.33  (44s)
+02:21:43 [0.81h]   AutoQ-main-4           val  74.67  test  76.03  (19s)
+02:22:25 [0.82h]   AutoQ-main-5           val  48.00  test  49.13  (41s)
+02:22:46 [0.82h]   AutoQ-main-6           val  76.67  test  80.23  (20s)
+02:23:04 [0.83h]   AutoQ-main-7           val  75.87  test  79.20  (18s)
+02:23:19 [0.83h]   AutoQ-compact-0        val  78.13  test  78.53  (14s)
+02:23:32 [0.84h]   AutoQ-compact-1        val  80.00  test  80.36  (13s)
+02:23:43 [0.84h]   AutoQ-compact-2        val  78.27  test  78.61  (10s)
+02:23:56 [0.84h]   AutoQ-compact-3        val  78.53  test  78.27  (12s)
+02:24:06 [0.85h]   AutoQ-compact-4        val  62.40  test  63.82  (10s)
+02:24:20 [0.85h]   AutoQ-compact-5        val  78.00  test  77.60  (13s)
+02:24:32 [0.85h]   AutoQ-compact-6        val  70.27  test  69.77  (12s)
+02:24:43 [0.86h]   AutoQ-compact-7        val  61.47  test  62.95  (10s)
+02:24:44 [0.86h]   MLP-matched            val  80.13  test  80.37  (1s)
+02:24:44 [0.86h]   calibration T=1.030 ECE 0.0099->0.0147
+02:25:04 [0.86h]   Fixed-AutoQ-main-ep5   val  73.07  test  74.88  (19s)
+02:25:43 [0.87h]   Fixed-AutoQ-main-ep10  val  71.60  test  70.37  (38s)
+02:25:56 [0.88h]   Fixed-AutoQ-compact-ep5 val  79.73  test  80.48  (13s)
+02:26:23 [0.88h]   Fixed-AutoQ-compact-ep10 val  81.33  test  81.88  (26s)
+02:32:25 [0.98h]   SHAP seed 0 done
+02:32:25 [0.98h] seed 0 finished
+02:32:25 [0.98h] ===== seed 1 =====
+02:32:25 [0.98h]   -- QSTAR v2 protocol arm, seed 1
+02:32:30 [0.99h]   QS-Linear test 84.34   QS-MLP8 test 83.74  (2s, 3s)
+02:33:07 [1.00h]   KetGPT-160               val  86.00  test@100  83.98  exact  83.92  (34s)
+02:34:56 [1.03h]   KetGPT-180               val  78.00  test@100  76.78  exact  77.24  (101s)
+02:36:15 [1.05h]   KetGPT-442               val  78.53  test@100  76.00  exact  76.52  (71s)
+02:39:11 [1.10h]   KetGPT-22                val  79.60  test@100  80.05  exact  80.24  (157s)
+02:39:50 [1.11h]   KetGPT-160-shottrain     val  84.80  test@100  83.51  exact  83.62  (36s)
+02:39:50 [1.11h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160
+02:39:52 [1.11h]   Linear                 val  82.40  test  82.91  (1s)
+02:39:53 [1.11h]   MLP-16                 val  82.93  test  82.73  (1s)
+02:39:59 [1.11h]   QTL-q4-L1              val  38.13  test  37.79  (6s)
+02:40:09 [1.11h]   QTL-q4-L2              val  30.13  test  29.87  (10s)
+02:40:25 [1.12h]   QTL-q4-L4              val  29.07  test  30.03  (16s)
+02:40:35 [1.12h]   QTL-q6-L1              val  34.53  test  32.57  (9s)
+02:40:50 [1.12h]   QTL-q6-L2              val  51.07  test  50.59  (15s)
+02:41:16 [1.13h]   QTL-q6-L4              val  50.80  test  51.14  (26s)
+02:41:31 [1.14h]   QTL-q8-L1              val  44.40  test  43.58  (14s)
+02:41:54 [1.14h]   QTL-q8-L2              val  47.87  test  45.47  (23s)
+02:42:36 [1.15h]   QTL-q8-L4              val  44.93  test  45.39  (40s)
+02:42:52 [1.16h]   AutoQ-main-0           val  75.73  test  75.75  (16s)
+02:43:09 [1.16h]   AutoQ-main-1           val  59.07  test  57.95  (16s)
+02:43:55 [1.18h]   AutoQ-main-2           val  55.60  test  55.10  (44s)
+02:44:30 [1.19h]   AutoQ-main-3           val  58.40  test  58.43  (33s)
+02:44:49 [1.19h]   AutoQ-main-4           val  78.80  test  78.59  (19s)
+02:45:21 [1.20h]   AutoQ-main-5           val  78.40  test  77.74  (31s)
+02:45:45 [1.21h]   AutoQ-main-6           val  69.60  test  68.63  (23s)
+02:46:06 [1.21h]   AutoQ-main-7           val  69.60  test  71.20  (20s)
+02:46:15 [1.21h]   AutoQ-compact-0        val  79.47  test  80.78  (9s)
+02:46:31 [1.22h]   AutoQ-compact-1        val  79.60  test  79.12  (15s)
+02:46:49 [1.22h]   AutoQ-compact-2        val  75.20  test  72.44  (17s)
+02:47:02 [1.23h]   AutoQ-compact-3        val  75.60  test  73.52  (13s)
+02:47:20 [1.23h]   AutoQ-compact-4        val  79.73  test  78.90  (17s)
+02:47:29 [1.23h]   AutoQ-compact-5        val  82.00  test  81.71  (8s)
+02:47:48 [1.24h]   AutoQ-compact-6        val  59.47  test  60.49  (19s)
+02:48:01 [1.24h]   AutoQ-compact-7        val  80.27  test  80.72  (12s)
+02:48:02 [1.24h]   MLP-matched            val  76.53  test  77.06  (1s)
+02:48:02 [1.24h]   calibration T=1.016 ECE 0.0104->0.0103
+02:48:22 [1.25h]   Fixed-AutoQ-main-ep5   val  80.67  test  80.34  (18s)
+02:49:00 [1.26h]   Fixed-AutoQ-main-ep10  val  78.67  test  79.63  (37s)
+02:49:13 [1.26h]   Fixed-AutoQ-compact-ep5 val  62.00  test  62.57  (13s)
+02:49:39 [1.27h]   Fixed-AutoQ-compact-ep10 val  83.73  test  83.75  (25s)
+02:56:17 [1.38h]   SHAP seed 1 done
+02:56:17 [1.38h] seed 1 finished
+02:56:17 [1.38h] ===== seed 2 =====
+02:56:17 [1.38h]   -- QSTAR v2 protocol arm, seed 2
+02:56:22 [1.38h]   QS-Linear test 84.66   QS-MLP8 test 81.36  (2s, 3s)
+02:56:58 [1.39h]   KetGPT-160               val  88.00  test@100  84.44  exact  84.61  (33s)
+02:58:43 [1.42h]   KetGPT-180               val  82.93  test@100  80.57  exact  80.69  (97s)
+03:01:31 [1.47h]   KetGPT-22                val  82.40  test@100  78.87  exact  79.55  (150s)
+03:02:47 [1.49h]   KetGPT-442               val  81.60  test@100  78.19  exact  78.67  (69s)
+03:03:25 [1.50h]   KetGPT-160-shottrain     val  84.40  test@100  83.60  exact  83.64  (35s)
+03:03:25 [1.50h]   KetGPT pool [160, 180, 22, 442]: validation picks #160, test would pick #160
+03:03:27 [1.50h]   Linear                 val  86.00  test  84.68  (1s)
+03:03:28 [1.50h]   MLP-16                 val  84.13  test  82.75  (1s)
+03:03:34 [1.50h]   QTL-q4-L1              val  51.87  test  53.17  (6s)
+03:03:44 [1.51h]   QTL-q4-L2              val  42.40  test  40.23  (9s)
+03:04:00 [1.51h]   QTL-q4-L4              val  54.80  test  54.08  (16s)
+03:04:09 [1.51h]   QTL-q6-L1              val  24.00  test  22.24  (9s)
+03:04:24 [1.52h]   QTL-q6-L2              val  50.93  test  50.19  (15s)
+03:04:50 [1.52h]   QTL-q6-L4              val  59.07  test  56.21  (25s)
+03:05:04 [1.53h]   QTL-q8-L1              val  57.47  test  56.27  (14s)
+03:05:27 [1.53h]   QTL-q8-L2              val  39.20  test  38.25  (22s)
+03:06:07 [1.55h]   QTL-q8-L4              val  49.60  test  48.51  (39s)
+03:06:49 [1.56h]   AutoQ-main-0           val  71.60  test  69.52  (40s)
+03:07:36 [1.57h]   AutoQ-main-1           val  74.00  test  72.46  (45s)
+03:07:55 [1.58h]   AutoQ-main-2           val  77.20  test  75.72  (18s)
+03:08:39 [1.59h]   AutoQ-main-3           val  64.67  test  62.56  (42s)
+03:09:02 [1.59h]   AutoQ-main-4           val  80.67  test  78.55  (22s)
+03:09:43 [1.61h]   AutoQ-main-5           val  67.60  test  63.59  (39s)
+03:10:15 [1.61h]   AutoQ-main-6           val  82.00  test  79.91  (31s)
+03:10:39 [1.62h]   AutoQ-main-7           val  77.73  test  75.43  (23s)
+03:10:53 [1.62h]   AutoQ-compact-0        val  82.93  test  80.08  (13s)
+03:11:02 [1.63h]   AutoQ-compact-1        val  76.93  test  74.17  (9s)
+03:11:18 [1.63h]   AutoQ-compact-2        val  79.47  test  77.92  (15s)
+03:11:31 [1.64h]   AutoQ-compact-3        val  74.00  test  70.72  (13s)
+03:11:46 [1.64h]   AutoQ-compact-4        val  75.20  test  72.30  (14s)
+03:12:03 [1.64h]   AutoQ-compact-5        val  60.93  test  59.94  (16s)
+03:12:14 [1.65h]   AutoQ-compact-6        val  79.73  test  78.10  (11s)
+03:12:29 [1.65h]   AutoQ-compact-7        val  83.60  test  79.54  (14s)
+03:12:30 [1.65h]   MLP-matched            val  74.00  test  71.07  (1s)
+03:12:30 [1.65h]   calibration T=0.882 ECE 0.0118->0.0141
+03:12:50 [1.66h]   Fixed-AutoQ-main-ep5   val  81.60  test  80.15  (19s)
+03:13:28 [1.67h]   Fixed-AutoQ-main-ep10  val  84.80  test  82.15  (37s)
+03:13:42 [1.67h]   Fixed-AutoQ-compact-ep5 val  80.80  test  78.89  (13s)
+03:14:07 [1.68h]   Fixed-AutoQ-compact-ep10 val  85.73  test  82.84  (25s)
+03:24:25 [1.85h]   SHAP seed 2 done
+03:24:25 [1.85h] seed 2 finished
+03:24:25 [1.85h] ===== seed 3 =====
+03:24:25 [1.85h]   -- QSTAR v2 protocol arm, seed 3
+03:24:30 [1.85h]   QS-Linear test 84.29   QS-MLP8 test 83.75  (2s, 3s)
+03:25:05 [1.86h]   KetGPT-160               val  84.67  test@100  83.97  exact  84.14  (32s)
+03:26:50 [1.89h]   KetGPT-180               val  84.40  test@100  83.39  exact  83.66  (97s)
+03:29:37 [1.94h]   KetGPT-22                val  79.33  test@100  78.95  exact  78.77  (149s)
+03:30:52 [1.96h]   KetGPT-442               val  82.53  test@100  81.14  exact  82.25  (68s)
+03:31:28 [1.97h]   KetGPT-160-shottrain     val  84.13  test@100  83.49  exact  83.45  (34s)
+03:31:28 [1.97h]   KetGPT pool [160, 180, 22, 442]: validation picks #160, test would pick #160
+03:31:30 [1.97h]   Linear                 val  82.80  test  83.12  (1s)
+03:31:32 [1.97h]   MLP-16                 val  84.40  test  83.76  (1s)
+03:31:38 [1.97h]   QTL-q4-L1              val  39.07  test  39.93  (6s)
+03:31:47 [1.97h]   QTL-q4-L2              val  37.73  test  38.25  (9s)
+03:32:03 [1.98h]   QTL-q4-L4              val  48.27  test  48.86  (16s)
+03:32:12 [1.98h]   QTL-q6-L1              val  40.13  test  39.52  (9s)
+03:32:27 [1.98h]   QTL-q6-L2              val  45.60  test  46.94  (14s)
+03:32:52 [1.99h]   QTL-q6-L4              val  48.27  test  49.77  (25s)
+03:33:06 [2.00h]   QTL-q8-L1              val  42.80  test  43.55  (14s)
+03:33:29 [2.00h]   QTL-q8-L2              val  45.87  test  46.18  (22s)
+03:34:09 [2.01h]   QTL-q8-L4              val  33.87  test  33.53  (38s)
+03:34:35 [2.02h]   AutoQ-main-0           val  75.60  test  76.01  (25s)
+03:34:57 [2.03h]   AutoQ-main-1           val  78.13  test  77.88  (21s)
+03:35:32 [2.04h]   AutoQ-main-2           val  71.33  test  72.59  (34s)
+03:35:52 [2.04h]   AutoQ-main-3           val  78.53  test  78.75  (19s)
+03:36:28 [2.05h]   AutoQ-main-4           val  42.13  test  42.09  (34s)
+03:36:54 [2.06h]   AutoQ-main-5           val  81.87  test  80.51  (26s)
+03:37:24 [2.07h]   AutoQ-main-6           val  63.33  test  65.26  (28s)
+03:38:06 [2.08h]   AutoQ-main-7           val  59.87  test  60.10  (41s)
+03:38:15 [2.08h]   AutoQ-compact-0        val  79.87  test  80.28  (8s)
+03:38:29 [2.09h]   AutoQ-compact-1        val  60.93  test  59.98  (14s)
+03:38:38 [2.09h]   AutoQ-compact-2        val  78.13  test  79.63  (9s)
+03:38:55 [2.09h]   AutoQ-compact-3        val  75.87  test  75.55  (16s)
+03:39:06 [2.10h]   AutoQ-compact-4        val  73.47  test  72.72  (11s)
+03:39:15 [2.10h]   AutoQ-compact-5        val  72.13  test  73.02  (9s)
+03:39:26 [2.10h]   AutoQ-compact-6        val  70.93  test  70.83  (11s)
+03:39:40 [2.10h]   AutoQ-compact-7        val  78.67  test  77.86  (14s)
+03:39:42 [2.11h]   MLP-matched            val  81.87  test  81.59  (1s)
+03:39:42 [2.11h]   calibration T=1.005 ECE 0.0115->0.0126
+03:40:01 [2.11h]   Fixed-AutoQ-main-ep5   val  46.13  test  45.17  (18s)
+03:40:37 [2.12h]   Fixed-AutoQ-main-ep10  val  81.47  test  82.25  (36s)
+03:40:50 [2.12h]   Fixed-AutoQ-compact-ep5 val  73.60  test  73.83  (12s)
+03:41:15 [2.13h]   Fixed-AutoQ-compact-ep10 val  79.47  test  80.11  (25s)
+03:48:57 [2.26h]   SHAP seed 3 done
+03:48:57 [2.26h] seed 3 finished
+03:48:57 [2.26h] ===== seed 4 =====
+03:48:57 [2.26h]   -- QSTAR v2 protocol arm, seed 4
+03:49:02 [2.26h]   QS-Linear test 85.04   QS-MLP8 test 83.54  (2s, 3s)
+03:49:37 [2.27h]   KetGPT-160               val  83.07  test@100  82.71  exact  82.92  (32s)
+03:51:23 [2.30h]   KetGPT-180               val  83.87  test@100  83.22  exact  83.35  (97s)
+03:54:10 [2.35h]   KetGPT-22                val  79.33  test@100  78.71  exact  79.40  (150s)
+03:55:24 [2.37h]   KetGPT-442               val  80.80  test@100  78.31  exact  79.35  (67s)
+03:56:00 [2.38h]   KetGPT-160-shottrain     val  83.33  test@100  82.92  exact  83.05  (33s)
+03:56:00 [2.38h]   KetGPT pool [160, 180, 22, 442]: validation picks #180, test would pick #180
+03:56:02 [2.38h]   Linear                 val  80.93  test  80.89  (1s)
+03:56:03 [2.38h]   MLP-16                 val  84.80  test  83.59  (1s)
+03:56:09 [2.38h]   QTL-q4-L1              val  37.60  test  36.24  (6s)
+03:56:18 [2.38h]   QTL-q4-L2              val  34.00  test  35.11  (9s)
+03:56:34 [2.39h]   QTL-q4-L4              val  23.33  test  22.85  (15s)
+03:56:43 [2.39h]   QTL-q6-L1              val  48.93  test  48.74  (9s)
+03:56:57 [2.39h]   QTL-q6-L2              val  66.67  test  67.57  (14s)
+03:57:22 [2.40h]   QTL-q6-L4              val  53.33  test  53.87  (25s)
+03:57:36 [2.40h]   QTL-q8-L1              val  41.33  test  40.08  (14s)
+03:57:58 [2.41h]   QTL-q8-L2              val  72.80  test  70.61  (22s)
+03:58:38 [2.42h]   QTL-q8-L4              val  38.13  test  38.09  (38s)
+03:58:55 [2.43h]   AutoQ-main-0           val  74.40  test  73.40  (17s)
+03:59:21 [2.43h]   AutoQ-main-1           val  77.73  test  76.84  (25s)
+03:59:41 [2.44h]   AutoQ-main-2           val  77.87  test  76.69  (19s)
+03:59:57 [2.44h]   AutoQ-main-3           val  71.60  test  71.01  (15s)
+04:00:38 [2.45h]   AutoQ-main-4           val  61.73  test  60.72  (39s)
+04:00:57 [2.46h]   AutoQ-main-5           val  81.73  test  81.05  (17s)
+04:01:20 [2.47h]   AutoQ-main-6           val  81.87  test  81.61  (22s)
+04:01:50 [2.47h]   AutoQ-main-7           val  71.87  test  70.44  (29s)
+04:02:03 [2.48h]   AutoQ-compact-0        val  59.20  test  60.09  (12s)
+04:02:20 [2.48h]   AutoQ-compact-1        val  79.20  test  78.99  (16s)
+04:02:28 [2.48h]   AutoQ-compact-2        val  80.93  test  79.89  (8s)
+04:02:37 [2.49h]   AutoQ-compact-3        val  64.93  test  63.50  (8s)
+04:02:51 [2.49h]   AutoQ-compact-4        val  72.40  test  71.83  (14s)
+04:03:06 [2.50h]   AutoQ-compact-5        val  81.47  test  82.85  (14s)
+04:03:21 [2.50h]   AutoQ-compact-6        val  64.27  test  63.94  (15s)
+04:03:34 [2.50h]   AutoQ-compact-7        val  80.80  test  79.15  (12s)
+04:03:35 [2.50h]   MLP-matched            val  77.07  test  77.96  (1s)
+04:03:35 [2.50h]   calibration T=0.924 ECE 0.0191->0.0101
+04:03:54 [2.51h]   Fixed-AutoQ-main-ep5   val  72.53  test  73.14  (18s)
+04:04:30 [2.52h]   Fixed-AutoQ-main-ep10  val  81.20  test  82.93  (35s)
+04:04:42 [2.52h]   Fixed-AutoQ-compact-ep5 val  79.47  test  78.69  (12s)
+04:05:07 [2.53h]   Fixed-AutoQ-compact-ep10 val  67.73  test  68.02  (24s)
+04:13:01 [2.66h]   SHAP seed 4 done
+04:13:01 [2.66h] seed 4 finished
+04:13:01 [2.66h] ===== seed 5 =====
+04:13:01 [2.66h]   -- QSTAR v2 protocol arm, seed 5
+04:13:06 [2.66h]   QS-Linear test 84.74   QS-MLP8 test 83.68  (2s, 3s)
+04:13:41 [2.67h]   KetGPT-160               val  86.13  test@100  83.65  exact  83.62  (32s)
+04:15:26 [2.70h]   KetGPT-180               val  84.53  test@100  82.28  exact  82.46  (97s)
+04:16:41 [2.72h]   KetGPT-442               val  82.67  test@100  80.65  exact  81.23  (68s)
+04:19:30 [2.77h]   KetGPT-22                val  83.60  test@100  81.70  exact  81.99  (151s)
+04:20:07 [2.78h]   KetGPT-160-shottrain     val  84.40  test@100  83.83  exact  83.81  (34s)
+04:20:07 [2.78h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160
+04:20:09 [2.78h]   Linear                 val  84.53  test  82.07  (1s)
+04:20:11 [2.78h]   MLP-16                 val  83.47  test  82.35  (1s)
+04:20:16 [2.78h]   QTL-q4-L1              val  21.33  test  21.28  (6s)
+04:20:26 [2.78h]   QTL-q4-L2              val  40.80  test  39.90  (9s)
+04:20:42 [2.79h]   QTL-q4-L4              val  42.27  test  40.70  (16s)
+04:20:51 [2.79h]   QTL-q6-L1              val  41.07  test  39.38  (9s)
+04:21:06 [2.80h]   QTL-q6-L2              val  32.40  test  32.28  (15s)
+04:21:31 [2.80h]   QTL-q6-L4              val  65.33  test  63.34  (25s)
+04:21:46 [2.81h]   QTL-q8-L1              val  42.40  test  41.39  (14s)
+04:22:09 [2.81h]   QTL-q8-L2              val  30.53  test  30.35  (22s)
+04:22:48 [2.82h]   QTL-q8-L4              val  52.53  test  50.87  (39s)
+04:23:06 [2.83h]   AutoQ-main-0           val  60.40  test  59.76  (17s)
+04:23:41 [2.84h]   AutoQ-main-1           val  45.47  test  43.89  (33s)
+04:23:56 [2.84h]   AutoQ-main-2           val  76.13  test  73.66  (15s)
+04:24:29 [2.85h]   AutoQ-main-3           val  71.33  test  71.36  (31s)
+04:24:46 [2.86h]   AutoQ-main-4           val  70.40  test  69.02  (16s)
+04:25:13 [2.86h]   AutoQ-main-5           val  72.53  test  72.86  (26s)
+04:25:32 [2.87h]   AutoQ-main-6           val  62.13  test  60.06  (19s)
+04:26:05 [2.88h]   AutoQ-main-7           val  63.60  test  60.93  (31s)
+04:26:15 [2.88h]   AutoQ-compact-0        val  82.80  test  80.71  (9s)
+04:26:29 [2.89h]   AutoQ-compact-1        val  42.13  test  40.66  (14s)
+04:26:40 [2.89h]   AutoQ-compact-2        val  81.20  test  80.29  (11s)
+04:26:51 [2.89h]   AutoQ-compact-3        val  75.60  test  74.64  (10s)
+04:27:08 [2.90h]   AutoQ-compact-4        val  73.33  test  71.26  (16s)
+04:27:17 [2.90h]   AutoQ-compact-5        val  82.13  test  81.52  (9s)
+04:27:31 [2.90h]   AutoQ-compact-6        val  65.87  test  66.40  (13s)
+04:27:39 [2.90h]   AutoQ-compact-7        val  80.93  test  77.03  (8s)
+04:27:40 [2.90h]   MLP-matched            val  82.00  test  79.58  (1s)
+04:27:41 [2.90h]   calibration T=0.919 ECE 0.0196->0.0114
+04:27:59 [2.91h]   Fixed-AutoQ-main-ep5   val  80.80  test  81.02  (18s)
+04:28:36 [2.92h]   Fixed-AutoQ-main-ep10  val  84.27  test  82.14  (36s)
+04:28:49 [2.92h]   Fixed-AutoQ-compact-ep5 val  74.53  test  73.11  (12s)
+04:29:14 [2.93h]   Fixed-AutoQ-compact-ep10 val  74.80  test  72.36  (25s)
+04:29:15 [2.93h] seed 5 finished
+04:29:15 [2.93h] ===== seed 6 =====
+04:29:15 [2.93h]   -- QSTAR v2 protocol arm, seed 6
+04:29:20 [2.93h]   QS-Linear test 84.68   QS-MLP8 test 81.77  (2s, 3s)
+04:29:55 [2.94h]   KetGPT-160               val  86.00  test@100  84.56  exact  84.82  (32s)
+04:31:39 [2.97h]   KetGPT-180               val  85.20  test@100  83.63  exact  83.65  (97s)
+04:32:53 [2.99h]   KetGPT-442               val  79.47  test@100  79.87  exact  80.19  (67s)
+04:35:39 [3.04h]   KetGPT-22                val  80.53  test@100  79.65  exact  80.41  (149s)
+04:36:15 [3.05h]   KetGPT-160-shottrain     val  86.53  test@100  84.97  exact  85.02  (33s)
+04:36:15 [3.05h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160
+04:36:17 [3.05h]   Linear                 val  80.00  test  80.48  (1s)
+04:36:18 [3.05h]   MLP-16                 val  82.40  test  81.62  (1s)
+04:36:24 [3.05h]   QTL-q4-L1              val  51.47  test  49.59  (6s)
+04:36:33 [3.05h]   QTL-q4-L2              val  49.07  test  50.55  (9s)
+04:36:49 [3.06h]   QTL-q4-L4              val  57.33  test  56.96  (15s)
+04:36:58 [3.06h]   QTL-q6-L1              val  30.13  test  30.24  (9s)
+04:37:12 [3.06h]   QTL-q6-L2              val  41.47  test  38.64  (14s)
+04:37:37 [3.07h]   QTL-q6-L4              val  41.87  test  41.65  (25s)
+04:37:51 [3.07h]   QTL-q8-L1              val  38.40  test  38.41  (14s)
+04:38:13 [3.08h]   QTL-q8-L2              val  47.33  test  45.91  (22s)
+04:38:52 [3.09h]   QTL-q8-L4              val  54.00  test  56.04  (38s)
+04:39:38 [3.10h]   AutoQ-main-0           val  79.07  test  79.43  (43s)
+04:40:00 [3.11h]   AutoQ-main-1           val  70.93  test  72.09  (22s)
+04:40:35 [3.12h]   AutoQ-main-2           val  74.13  test  73.75  (34s)
+04:41:11 [3.13h]   AutoQ-main-3           val  72.67  test  72.50  (34s)
+04:41:42 [3.14h]   AutoQ-main-4           val  78.93  test  76.77  (30s)
+04:42:00 [3.14h]   AutoQ-main-5           val  64.80  test  64.11  (17s)
+04:42:28 [3.15h]   AutoQ-main-6           val  73.20  test  72.55  (27s)
+04:42:52 [3.16h]   AutoQ-main-7           val  64.27  test  63.46  (23s)
+04:43:09 [3.16h]   AutoQ-compact-0        val  77.73  test  78.59  (16s)
+04:43:24 [3.17h]   AutoQ-compact-1        val  67.73  test  65.69  (15s)
+04:43:39 [3.17h]   AutoQ-compact-2        val  48.00  test  48.49  (15s)
+04:43:49 [3.17h]   AutoQ-compact-3        val  76.67  test  75.45  (9s)
+04:43:59 [3.18h]   AutoQ-compact-4        val  72.00  test  70.16  (10s)
+04:44:12 [3.18h]   AutoQ-compact-5        val  69.87  test  69.10  (12s)
+04:44:21 [3.18h]   AutoQ-compact-6        val  83.87  test  83.29  (8s)
+04:44:38 [3.19h]   AutoQ-compact-7        val  78.67  test  77.28  (17s)
+04:44:40 [3.19h]   MLP-matched            val  84.67  test  84.05  (1s)
+04:44:40 [3.19h]   calibration T=0.930 ECE 0.0401->0.0260
+04:44:58 [3.19h]   Fixed-AutoQ-main-ep5   val  77.60  test  78.30  (18s)
+04:45:35 [3.20h]   Fixed-AutoQ-main-ep10  val  65.47  test  66.28  (36s)
+04:45:48 [3.21h]   Fixed-AutoQ-compact-ep5 val  74.53  test  75.12  (13s)
+04:46:14 [3.21h]   Fixed-AutoQ-compact-ep10 val  75.47  test  77.21  (25s)
+04:46:16 [3.21h] seed 6 finished
+04:46:16 [3.21h] ===== seed 7 =====
+04:46:16 [3.21h]   -- QSTAR v2 protocol arm, seed 7
+04:46:21 [3.22h]   QS-Linear test 83.74   QS-MLP8 test 83.28  (2s, 3s)
+04:46:56 [3.23h]   KetGPT-160               val  87.07  test@100  84.20  exact  84.17  (32s)
+04:48:40 [3.25h]   KetGPT-180               val  85.87  test@100  83.12  exact  83.32  (97s)
+04:51:27 [3.30h]   KetGPT-22                val  83.60  test@100  80.42  exact  81.40  (149s)
+04:52:40 [3.32h]   KetGPT-442               val  83.33  test@100  80.05  exact  80.28  (66s)
+04:53:16 [3.33h]   KetGPT-160-shottrain     val  86.93  test@100  84.00  exact  84.02  (33s)
+04:53:16 [3.33h]   KetGPT pool [160, 180, 22, 442]: validation picks #160, test would pick #160
+04:53:18 [3.33h]   Linear                 val  69.33  test  68.81  (1s)
+04:53:19 [3.33h]   MLP-16                 val  85.20  test  82.70  (1s)
+04:53:25 [3.33h]   QTL-q4-L1              val  33.73  test  33.71  (6s)
+04:53:34 [3.34h]   QTL-q4-L2              val  48.00  test  47.07  (9s)
+04:53:50 [3.34h]   QTL-q4-L4              val  52.67  test  52.96  (15s)
+04:53:59 [3.34h]   QTL-q6-L1              val  42.40  test  43.14  (9s)
+04:54:13 [3.35h]   QTL-q6-L2              val  41.33  test  40.72  (14s)
+04:54:38 [3.35h]   QTL-q6-L4              val  42.53  test  42.49  (25s)
+04:54:52 [3.36h]   QTL-q8-L1              val  51.73  test  53.78  (13s)
+04:55:14 [3.36h]   QTL-q8-L2              val  58.00  test  57.34  (22s)
+04:55:53 [3.38h]   QTL-q8-L4              val  51.20  test  49.14  (38s)
+04:56:28 [3.38h]   AutoQ-main-0           val  63.07  test  62.60  (33s)
+04:56:57 [3.39h]   AutoQ-main-1           val  79.33  test  77.32  (28s)
+04:57:42 [3.41h]   AutoQ-main-2           val  59.87  test  59.06  (43s)
+04:58:16 [3.41h]   AutoQ-main-3           val  61.73  test  60.27  (32s)
+04:58:49 [3.42h]   AutoQ-main-4           val  64.00  test  63.54  (32s)
+04:59:09 [3.43h]   AutoQ-main-5           val  75.20  test  75.13  (19s)
+04:59:40 [3.44h]   AutoQ-main-6           val  72.67  test  70.20  (29s)
+05:00:19 [3.45h]   AutoQ-main-7           val  78.13  test  77.36  (38s)
+05:00:35 [3.45h]   AutoQ-compact-0        val  82.67  test  81.21  (15s)
+05:00:47 [3.46h]   AutoQ-compact-1        val  72.53  test  70.99  (12s)
+05:01:02 [3.46h]   AutoQ-compact-2        val  72.53  test  71.42  (14s)
+05:01:12 [3.46h]   AutoQ-compact-3        val  82.67  test  81.19  (10s)
+05:01:25 [3.47h]   AutoQ-compact-4        val  82.00  test  78.32  (12s)
+05:01:40 [3.47h]   AutoQ-compact-5        val  84.00  test  82.43  (14s)
+05:01:51 [3.47h]   AutoQ-compact-6        val  81.20  test  79.14  (11s)
+05:02:07 [3.48h]   AutoQ-compact-7        val  75.60  test  75.14  (15s)
+05:02:08 [3.48h]   MLP-matched            val  74.80  test  73.45  (1s)
+05:02:08 [3.48h]   calibration T=0.648 ECE 0.0694->0.0308
+05:02:27 [3.48h]   Fixed-AutoQ-main-ep5   val  73.73  test  72.10  (18s)
+05:03:05 [3.49h]   Fixed-AutoQ-main-ep10  val  86.53  test  82.66  (36s)
+05:03:18 [3.50h]   Fixed-AutoQ-compact-ep5 val  79.47  test  78.42  (13s)
+05:03:43 [3.51h]   Fixed-AutoQ-compact-ep10 val  80.80  test  80.15  (25s)
+05:03:45 [3.51h] seed 7 finished
+05:03:45 [3.51h] ===== seed 8 =====
+05:03:45 [3.51h]   -- QSTAR v2 protocol arm, seed 8
+05:03:50 [3.51h]   QS-Linear test 84.71   QS-MLP8 test 83.83  (2s, 3s)
+05:04:27 [3.52h]   KetGPT-160               val  84.40  test@100  84.41  exact  84.41  (34s)
+05:06:17 [3.55h]   KetGPT-180               val  83.33  test@100  82.53  exact  82.65  (102s)
+05:07:33 [3.57h]   KetGPT-442               val  75.33  test@100  73.16  exact  74.13  (69s)
+05:10:20 [3.62h]   KetGPT-22                val  80.13  test@100  79.01  exact  80.44  (149s)
+05:10:56 [3.63h]   KetGPT-160-shottrain     val  81.73  test@100  81.97  exact  81.70  (33s)
+05:10:56 [3.63h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160
+05:10:58 [3.63h]   Linear                 val  82.27  test  81.97  (1s)
+05:11:00 [3.63h]   MLP-16                 val  84.13  test  82.49  (1s)
+05:11:05 [3.63h]   QTL-q4-L1              val  35.07  test  36.43  (6s)
+05:11:14 [3.63h]   QTL-q4-L2              val  56.80  test  55.29  (9s)
+05:11:30 [3.64h]   QTL-q4-L4              val  27.20  test  25.79  (15s)
+05:11:39 [3.64h]   QTL-q6-L1              val  46.27  test  44.97  (9s)
+05:11:54 [3.64h]   QTL-q6-L2              val  65.60  test  66.32  (14s)
+05:12:19 [3.65h]   QTL-q6-L4              val  48.27  test  47.41  (25s)
+05:12:33 [3.65h]   QTL-q8-L1              val  37.60  test  36.94  (14s)
+05:12:55 [3.66h]   QTL-q8-L2              val  68.80  test  70.62  (22s)
+05:13:35 [3.67h]   QTL-q8-L4              val  46.00  test  45.22  (38s)
+05:14:04 [3.68h]   AutoQ-main-0           val  76.53  test  76.85  (28s)
+05:14:27 [3.68h]   AutoQ-main-1           val  80.13  test  80.26  (22s)
+05:14:57 [3.69h]   AutoQ-main-2           val  70.40  test  71.42  (29s)
+05:15:20 [3.70h]   AutoQ-main-3           val  52.27  test  49.77  (23s)
+05:16:04 [3.71h]   AutoQ-main-4           val  75.20  test  74.14  (41s)
+05:16:25 [3.72h]   AutoQ-main-5           val  32.00  test  31.97  (21s)
+05:16:58 [3.73h]   AutoQ-main-6           val  72.67  test  74.12  (31s)
+05:17:19 [3.73h]   AutoQ-main-7           val  80.67  test  81.70  (20s)
+05:17:31 [3.74h]   AutoQ-compact-0        val  75.87  test  77.10  (11s)
+05:17:45 [3.74h]   AutoQ-compact-1        val  69.60  test  72.52  (14s)
+05:17:54 [3.74h]   AutoQ-compact-2        val  77.47  test  77.94  (9s)
+05:18:05 [3.75h]   AutoQ-compact-3        val  81.33  test  81.11  (11s)
+05:18:14 [3.75h]   AutoQ-compact-4        val  76.80  test  75.93  (8s)
+05:18:31 [3.75h]   AutoQ-compact-5        val  80.93  test  80.93  (16s)
+05:18:40 [3.75h]   AutoQ-compact-6        val  71.33  test  71.33  (9s)
+05:18:58 [3.76h]   AutoQ-compact-7        val  70.80  test  69.97  (17s)
+05:19:00 [3.76h]   MLP-matched            val  79.60  test  80.91  (1s)
+05:19:00 [3.76h]   calibration T=0.912 ECE 0.0254->0.0155
+05:19:18 [3.77h]   Fixed-AutoQ-main-ep5   val  71.33  test  73.44  (18s)
+05:19:54 [3.78h]   Fixed-AutoQ-main-ep10  val  69.33  test  69.40  (35s)
+05:20:07 [3.78h]   Fixed-AutoQ-compact-ep5 val  59.07  test  60.02  (12s)
+05:20:33 [3.79h]   Fixed-AutoQ-compact-ep10 val  82.00  test  83.02  (25s)
+05:20:34 [3.79h] seed 8 finished
+05:20:34 [3.79h] ===== seed 9 =====
+05:20:34 [3.79h]   -- QSTAR v2 protocol arm, seed 9
+05:20:39 [3.79h]   QS-Linear test 84.17   QS-MLP8 test 81.54  (2s, 3s)
+05:21:13 [3.80h]   KetGPT-160               val  85.33  test@100  82.57  exact  82.48  (32s)
+05:22:57 [3.83h]   KetGPT-180               val  86.80  test@100  85.00  exact  84.88  (96s)
+05:25:43 [3.87h]   KetGPT-22                val  82.93  test@100  79.92  exact  80.09  (148s)
+05:26:56 [3.89h]   KetGPT-442               val  80.80  test@100  78.11  exact  78.85  (67s)
+05:27:33 [3.90h]   KetGPT-160-shottrain     val  86.67  test@100  84.40  exact  84.44  (34s)
+05:27:33 [3.90h]   KetGPT pool [160, 180, 22, 442]: validation picks #180, test would pick #180
+05:27:35 [3.90h]   Linear                 val  83.47  test  82.45  (1s)
+05:27:36 [3.90h]   MLP-16                 val  83.47  test  80.92  (1s)
+05:27:42 [3.91h]   QTL-q4-L1              val  20.00  test  20.17  (6s)
+05:27:51 [3.91h]   QTL-q4-L2              val  47.60  test  45.99  (9s)
+05:28:06 [3.91h]   QTL-q4-L4              val  39.60  test  40.06  (15s)
+05:28:16 [3.91h]   QTL-q6-L1              val  32.80  test  31.69  (9s)
+05:28:30 [3.92h]   QTL-q6-L2              val  39.33  test  38.28  (14s)
+05:28:55 [3.93h]   QTL-q6-L4              val  42.13  test  43.38  (25s)
+05:29:09 [3.93h]   QTL-q8-L1              val  35.47  test  36.15  (14s)
+05:29:31 [3.94h]   QTL-q8-L2              val  61.60  test  61.36  (22s)
+05:30:11 [3.95h]   QTL-q8-L4              val  32.40  test  32.51  (38s)
+05:30:55 [3.96h]   AutoQ-main-0           val  79.20  test  79.12  (43s)
+05:31:12 [3.96h]   AutoQ-main-1           val  79.60  test  77.93  (16s)
+05:31:49 [3.97h]   AutoQ-main-2           val  76.80  test  75.77  (36s)
+05:32:09 [3.98h]   AutoQ-main-3           val  39.73  test  39.88  (19s)
+05:32:33 [3.99h]   AutoQ-main-4           val  70.40  test  71.03  (23s)
+05:33:02 [3.99h]   AutoQ-main-5           val  70.27  test  68.07  (28s)
+05:33:33 [4.00h]   AutoQ-main-6           val  76.67  test  74.80  (29s)
+05:34:09 [4.01h]   AutoQ-main-7           val  78.53  test  76.53  (35s)
+05:34:25 [4.02h]   AutoQ-compact-0        val  79.20  test  77.89  (15s)
+05:34:36 [4.02h]   AutoQ-compact-1        val  83.33  test  80.72  (10s)
+05:34:50 [4.02h]   AutoQ-compact-2        val  80.40  test  78.99  (14s)
+05:35:07 [4.03h]   AutoQ-compact-3        val  82.53  test  79.27  (17s)
+05:35:21 [4.03h]   AutoQ-compact-4        val  71.60  test  71.80  (13s)
+05:35:35 [4.04h]   AutoQ-compact-5        val  48.67  test  46.63  (13s)
+05:35:45 [4.04h]   AutoQ-compact-6        val  65.33  test  64.56  (10s)
+05:35:55 [4.04h]   AutoQ-compact-7        val  81.07  test  81.18  (9s)
+05:35:57 [4.04h]   MLP-matched            val  81.07  test  79.29  (1s)
+05:35:57 [4.04h]   calibration T=0.887 ECE 0.0152->0.0105
+05:36:15 [4.05h]   Fixed-AutoQ-main-ep5   val  83.20  test  82.01  (18s)
+05:36:52 [4.06h]   Fixed-AutoQ-main-ep10  val  83.87  test  83.10  (36s)
+05:37:05 [4.06h]   Fixed-AutoQ-compact-ep5 val  78.40  test  77.81  (12s)
+05:37:31 [4.07h]   Fixed-AutoQ-compact-ep10 val  83.33  test  82.22  (25s)
+05:37:32 [4.07h] seed 9 finished
+05:37:51 [4.07h] Grad-CAM done
+05:38:00 [4.08h]   extract 0/244
+05:38:11 [4.08h]   extract 0/153
+05:38:12 [4.08h]   AntsBees seed 0 Linear: 94.77
+05:38:12 [4.08h]   AntsBees seed 0 MLP-16: 94.77
+05:38:13 [4.08h]   AntsBees seed 0 AutoQ-main: 94.12
+05:38:13 [4.08h]   AntsBees seed 1 Linear: 93.46
+05:38:13 [4.08h]   AntsBees seed 1 MLP-16: 94.12
+05:38:14 [4.08h]   AntsBees seed 1 AutoQ-main: 92.16
+05:38:15 [4.08h]   AntsBees seed 2 Linear: 94.77
+05:38:15 [4.08h]   AntsBees seed 2 MLP-16: 94.12
+05:38:16 [4.08h]   AntsBees seed 2 AutoQ-main: 92.16
+05:38:16 [4.08h]   AntsBees seed 3 Linear: 94.77
+05:38:16 [4.08h]   AntsBees seed 3 MLP-16: 94.77
+05:38:17 [4.08h]   AntsBees seed 3 AutoQ-main: 94.12
+05:38:17 [4.08h]   AntsBees seed 4 Linear: 95.42
+05:38:17 [4.08h]   AntsBees seed 4 MLP-16: 94.12
+05:38:18 [4.08h]   AntsBees seed 4 AutoQ-main: 92.16
+05:38:19 [4.08h] analysis written: primary_tests.csv, secondary_arm_tests.csv, secondary_tests.csv, SUMMARY.md
+05:38:19 [4.08h] ALL DONE

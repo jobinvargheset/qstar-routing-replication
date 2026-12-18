@@ -1,0 +1,531 @@
+[{"stream_name":"stderr","time":8.649654697,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.649772993,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.649778223,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.649780999,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.339981094,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.340012174,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.34001755,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.340020532,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.243856495,"data":"01:33:23 [0.00h] SMOKE=False OUT=/kaggle/working/results backbone device=cpu torch=2.11.0+cpu\n"}
+,{"stream_name":"stdout","time":36.107431432,"data":"01:33:43 [0.01h] PennyLane 0.45.1 check: max |diff| = 3.07e-07\n"}
+,{"stream_name":"stdout","time":926.978786749,"data":"01:48:33 [0.25h] KetGPT library 1000: 16 with 8 qubits, 4 of them with 10-80 params, 9 with \u003c= 150 gates; eligible 4: [22, 160, 180, 442]\n"}
+,{"stream_name":"stdout","time":926.978937019,"data":"01:48:33 [0.25h] DEVIATION: only 2 eligible circuits besides #160/#180 (planned 6); every seed's pool uses all of them: [22, 442]\n"}
+,{"stream_name":"stdout","time":928.077013921,"data":"01:48:35 [0.25h] KetGPT check vs PennyLane (4 circuits): max |diff| = 2.51e-06\n"}
+,{"stream_name":"stdout","time":928.077052249,"data":"01:48:35 [0.25h] KetGPT #160: qubits 8, params 10, gates 9, ops ['U2', 'Hadamard', 'U2', 'Hadamard', 'U2', 'Hadamard', 'U2', 'U2', 'Hadamard']\n"}
+,{"stream_name":"stdout","time":928.077059163,"data":"01:48:35 [0.25h] KetGPT #180: qubits 8, params 58, gates 49, ops ['U2', 'U2', 'U2', 'Hadamard', 'U2', 'Hadamard', 'U2', 'U2', 'Hadamard', 'U2', 'Hadamard', 'U2', 'Hadamard', 'Hadamard', 'U2', 'Hadamard', 'U2', 'Hadamard', 'Hadamard', 'Hadamard', 'Hadamard', 'U2', 'U2', 'Hadamard', 'U2', 'U2', 'U2', 'Hadamard', 'U2', 'U2', 'Hadamard', 'Hadamard', 'U2', 'U2', 'U2', 'Hadamard', 'Hadamard', 'Hadamard', 'CZ', 'U2', 'U2', 'U2', 'U2', 'U2', 'U2', 'U2', 'Hadamard', 'U2', 'U2']\n"}
+,{"stream_name":"stdout","time":928.077067772,"data":"01:48:35 [0.25h] KetGPT: library 1000, eligible 4, used 4\n"}
+,{"stream_name":"stderr","time":938.047442633,"data":"\r  0%|          | 0.00/26.4M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":938.149682028,"data":"\r  0%|          | 0.00/26.4M [00:00\u003c?, ?B/s]\r 34%|███▎      | 8.88M/26.4M [00:00\u003c00:00, 88.8MB/s]\n"}
+,{"stream_name":"stderr","time":938.248289744,"data":"\r 34%|███▎      | 8.88M/26.4M [00:00\u003c00:00, 88.8MB/s]\r 90%|████████▉ | 23.8M/26.4M [00:00\u003c00:00, 124MB/s] \n"}
+,{"stream_name":"stderr","time":938.275970557,"data":"\r 90%|████████▉ | 23.8M/26.4M [00:00\u003c00:00, 124MB/s] \r100%|██████████| 26.4M/26.4M [00:00\u003c00:00, 116MB/s]\n"}
+,{"stream_name":"stderr","time":938.349992739,"data":"\r100%|██████████| 26.4M/26.4M [00:00\u003c00:00, 116MB/s]\n"}
+,{"stream_name":"stderr","time":938.350029246,"data":"\n"}
+,{"stream_name":"stderr","time":938.350035521,"data":"\n"}
+,{"stream_name":"stderr","time":938.783558786,"data":"\r  0%|          | 0.00/29.5k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":938.792898507,"data":"\r  0%|          | 0.00/29.5k [00:00\u003c?, ?B/s]\r100%|██████████| 29.5k/29.5k [00:00\u003c00:00, 3.40MB/s]\n"}
+,{"stream_name":"stderr","time":938.912963222,"data":"\r100%|██████████| 29.5k/29.5k [00:00\u003c00:00, 3.40MB/s]\n"}
+,{"stream_name":"stderr","time":938.912999552,"data":"\n"}
+,{"stream_name":"stderr","time":938.913004703,"data":"\n"}
+,{"stream_name":"stderr","time":938.913879287,"data":"\r  0%|          | 0.00/4.42M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":939.008507481,"data":"\r  0%|          | 0.00/4.42M [00:00\u003c?, ?B/s]\r100%|██████████| 4.42M/4.42M [00:00\u003c00:00, 47.2MB/s]\n"}
+,{"stream_name":"stderr","time":939.114802457,"data":"\r100%|██████████| 4.42M/4.42M [00:00\u003c00:00, 47.2MB/s]\n"}
+,{"stream_name":"stderr","time":939.114837677,"data":"\n"}
+,{"stream_name":"stderr","time":939.114842159,"data":"\n"}
+,{"stream_name":"stderr","time":939.201946068,"data":"\r  0%|          | 0.00/5.15k [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":939.202872728,"data":"\r  0%|          | 0.00/5.15k [00:00\u003c?, ?B/s]\r100%|██████████| 5.15k/5.15k [00:00\u003c00:00, 11.5MB/s]\n"}
+,{"stream_name":"stderr","time":939.2086717,"data":"\r100%|██████████| 5.15k/5.15k [00:00\u003c00:00, 11.5MB/s]\n"}
+,{"stream_name":"stderr","time":939.208699097,"data":"\n"}
+,{"stream_name":"stderr","time":939.208715579,"data":"\n"}
+,{"stream_name":"stdout","time":939.636694539,"data":"Downloading: \"https://download.pytorch.org/models/resnet18-f37072fd.pth\" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth\n"}
+,{"stream_name":"stderr","time":939.637626915,"data":"\r  0%|          | 0.00/44.7M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":939.738984033,"data":"\r  0%|          | 0.00/44.7M [00:00\u003c?, ?B/s]\r 38%|███▊      | 16.8M/44.7M [00:00\u003c00:00, 175MB/s]\n"}
+,{"stream_name":"stderr","time":939.839141338,"data":"\r 38%|███▊      | 16.8M/44.7M [00:00\u003c00:00, 175MB/s]\r 79%|███████▉  | 35.4M/44.7M [00:00\u003c00:00, 187MB/s]\n"}
+,{"stream_name":"stderr","time":939.885126113,"data":"\r 79%|███████▉  | 35.4M/44.7M [00:00\u003c00:00, 187MB/s]\r100%|██████████| 44.7M/44.7M [00:00\u003c00:00, 190MB/s]\n"}
+,{"stream_name":"stderr","time":939.939414049,"data":"\r100%|██████████| 44.7M/44.7M [00:00\u003c00:00, 190MB/s]\n"}
+,{"stream_name":"stderr","time":939.939447427,"data":"\n"}
+,{"stream_name":"stderr","time":939.939452837,"data":"\n"}
+,{"stream_name":"stdout","time":939.980314776,"data":"01:48:47 [0.26h] extracting 20000 train-pool + 10000 test features on cpu\n"}
+,{"stream_name":"stdout","time":946.084221707,"data":"01:48:53 [0.26h]   extract 0/20000\n"}
+,{"stream_name":"stdout","time":1047.84322965,"data":"01:50:34 [0.29h]   extract 2560/20000\n"}
+,{"stream_name":"stdout","time":1149.710659709,"data":"01:52:16 [0.31h]   extract 5120/20000\n"}
+,{"stream_name":"stdout","time":1254.120737728,"data":"01:54:01 [0.34h]   extract 7680/20000\n"}
+,{"stream_name":"stdout","time":1359.049285613,"data":"01:55:46 [0.37h]   extract 10240/20000\n"}
+,{"stream_name":"stdout","time":1463.862706913,"data":"01:57:30 [0.40h]   extract 12800/20000\n"}
+,{"stream_name":"stdout","time":1568.150077665,"data":"01:59:15 [0.43h]   extract 15360/20000\n"}
+,{"stream_name":"stdout","time":1672.541161837,"data":"02:00:59 [0.46h]   extract 17920/20000\n"}
+,{"stream_name":"stdout","time":1758.059609391,"data":"02:02:25 [0.48h]   extract 0/10000\n"}
+,{"stream_name":"stdout","time":1864.663600736,"data":"02:04:11 [0.51h]   extract 2560/10000\n"}
+,{"stream_name":"stdout","time":1970.877851893,"data":"02:05:57 [0.54h]   extract 5120/10000\n"}
+,{"stream_name":"stdout","time":2076.656336261,"data":"02:07:43 [0.57h]   extract 7680/10000\n"}
+,{"stream_name":"stdout","time":2167.394690699,"data":"02:09:14 [0.60h] features: train pool (20000, 512), test (10000, 512)\n"}
+,{"stream_name":"stdout","time":2167.394733122,"data":"02:09:14 [0.60h] ===== seed 0 =====\n"}
+,{"stream_name":"stdout","time":2167.81838798,"data":"02:09:14 [0.60h]   -- QSTAR v2 protocol arm, seed 0\n"}
+,{"stream_name":"stdout","time":2173.008565005,"data":"02:09:20 [0.60h]   QS-Linear test 84.15   QS-MLP8 test 83.81  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":2208.465530692,"data":"02:09:55 [0.61h]   KetGPT-160               val  83.73  test@100  84.08  exact  84.20  (33s)\n"}
+,{"stream_name":"stdout","time":2320.10549328,"data":"02:11:47 [0.64h]   KetGPT-180               val  82.53  test@100  84.06  exact  84.26  (103s)\n"}
+,{"stream_name":"stdout","time":2399.696708233,"data":"02:13:06 [0.66h]   KetGPT-442               val  79.20  test@100  79.28  exact  79.73  (72s)\n"}
+,{"stream_name":"stdout","time":2579.251025028,"data":"02:16:06 [0.71h]   KetGPT-22                val  79.60  test@100  79.98  exact  80.47  (159s)\n"}
+,{"stream_name":"stdout","time":2619.727615232,"data":"02:16:46 [0.72h]   KetGPT-160-shottrain     val  82.93  test@100  84.11  exact  84.23  (37s)\n"}
+,{"stream_name":"stdout","time":2619.7276566,"data":"02:16:46 [0.72h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160\n"}
+,{"stream_name":"stdout","time":2621.770098052,"data":"02:16:48 [0.72h]   Linear                 val  81.47  test  82.74  (1s)\n"}
+,{"stream_name":"stdout","time":2623.251227801,"data":"02:16:50 [0.72h]   MLP-16                 val  80.80  test  81.49  (1s)\n"}
+,{"stream_name":"stdout","time":2629.543641645,"data":"02:16:56 [0.73h]   QTL-q4-L1              val  19.47  test  19.03  (6s)\n"}
+,{"stream_name":"stdout","time":2639.326169334,"data":"02:17:06 [0.73h]   QTL-q4-L2              val  22.40  test  21.97  (10s)\n"}
+,{"stream_name":"stdout","time":2656.25845034,"data":"02:17:23 [0.73h]   QTL-q4-L4              val  40.27  test  41.27  (17s)\n"}
+,{"stream_name":"stdout","time":2666.327599509,"data":"02:17:33 [0.74h]   QTL-q6-L1              val  30.67  test  30.88  (10s)\n"}
+,{"stream_name":"stdout","time":2682.092529968,"data":"02:17:49 [0.74h]   QTL-q6-L2              val  55.60  test  56.46  (15s)\n"}
+,{"stream_name":"stdout","time":2708.516658661,"data":"02:18:15 [0.75h]   QTL-q6-L4              val  59.33  test  59.54  (26s)\n"}
+,{"stream_name":"stdout","time":2723.218478572,"data":"02:18:30 [0.75h]   QTL-q8-L1              val  22.80  test  22.76  (14s)\n"}
+,{"stream_name":"stdout","time":2746.913640093,"data":"02:18:53 [0.76h]   QTL-q8-L2              val  56.13  test  57.50  (23s)\n"}
+,{"stream_name":"stdout","time":2787.693430717,"data":"02:19:34 [0.77h]   QTL-q8-L4              val  64.80  test  64.50  (39s)\n"}
+,{"stream_name":"stdout","time":2807.005184814,"data":"02:19:54 [0.78h]   AutoQ-main-0           val  78.93  test  80.59  (18s)\n"}
+,{"stream_name":"stdout","time":2832.066322673,"data":"02:20:19 [0.78h]   AutoQ-main-1           val  57.20  test  59.10  (24s)\n"}
+,{"stream_name":"stdout","time":2850.24562124,"data":"02:20:37 [0.79h]   AutoQ-main-2           val  77.73  test  78.05  (17s)\n"}
+,{"stream_name":"stdout","time":2896.642029636,"data":"02:21:23 [0.80h]   AutoQ-main-3           val  66.27  test  66.33  (44s)\n"}
+,{"stream_name":"stdout","time":2916.071736796,"data":"02:21:43 [0.81h]   AutoQ-main-4           val  74.67  test  76.03  (19s)\n"}
+,{"stream_name":"stdout","time":2958.419566084,"data":"02:22:25 [0.82h]   AutoQ-main-5           val  48.00  test  49.13  (41s)\n"}
+,{"stream_name":"stdout","time":2979.149639112,"data":"02:22:46 [0.82h]   AutoQ-main-6           val  76.67  test  80.23  (20s)\n"}
+,{"stream_name":"stdout","time":2997.6499435,"data":"02:23:04 [0.83h]   AutoQ-main-7           val  75.87  test  79.20  (18s)\n"}
+,{"stream_name":"stdout","time":3012.28093066,"data":"02:23:19 [0.83h]   AutoQ-compact-0        val  78.13  test  78.53  (14s)\n"}
+,{"stream_name":"stdout","time":3025.780866175,"data":"02:23:32 [0.84h]   AutoQ-compact-1        val  80.00  test  80.36  (13s)\n"}
+,{"stream_name":"stdout","time":3036.522029903,"data":"02:23:43 [0.84h]   AutoQ-compact-2        val  78.27  test  78.61  (10s)\n"}
+,{"stream_name":"stdout","time":3049.375753228,"data":"02:23:56 [0.84h]   AutoQ-compact-3        val  78.53  test  78.27  (12s)\n"}
+,{"stream_name":"stdout","time":3059.38450666,"data":"02:24:06 [0.85h]   AutoQ-compact-4        val  62.40  test  63.82  (10s)\n"}
+,{"stream_name":"stdout","time":3072.99608367,"data":"02:24:20 [0.85h]   AutoQ-compact-5        val  78.00  test  77.60  (13s)\n"}
+,{"stream_name":"stdout","time":3085.575550394,"data":"02:24:32 [0.85h]   AutoQ-compact-6        val  70.27  test  69.77  (12s)\n"}
+,{"stream_name":"stdout","time":3096.381658459,"data":"02:24:43 [0.86h]   AutoQ-compact-7        val  61.47  test  62.95  (10s)\n"}
+,{"stream_name":"stdout","time":3097.891416222,"data":"02:24:44 [0.86h]   MLP-matched            val  80.13  test  80.37  (1s)\n"}
+,{"stream_name":"stdout","time":3097.891455289,"data":"02:24:44 [0.86h]   calibration T=1.030 ECE 0.0099-\u003e0.0147\n"}
+,{"stream_name":"stderr","time":3097.956788233,"data":"/tmp/ipykernel_16/925207595.py:7: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":3097.956840089,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":3097.956847673,"data":"  return float(logT.exp())\n"}
+,{"stream_name":"stderr","time":3097.956852772,"data":"\n"}
+,{"stream_name":"stderr","time":3097.956857528,"data":"/tmp/ipykernel_16/925207595.py:7: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":3097.956862302,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":3097.956867375,"data":"  return float(logT.exp())\n"}
+,{"stream_name":"stdout","time":3117.674849051,"data":"02:25:04 [0.86h]   Fixed-AutoQ-main-ep5   val  73.07  test  74.88  (19s)\n"}
+,{"stream_name":"stdout","time":3156.150631771,"data":"02:25:43 [0.87h]   Fixed-AutoQ-main-ep10  val  71.60  test  70.37  (38s)\n"}
+,{"stream_name":"stdout","time":3169.836672521,"data":"02:25:56 [0.88h]   Fixed-AutoQ-compact-ep5 val  79.73  test  80.48  (13s)\n"}
+,{"stream_name":"stdout","time":3196.626839423,"data":"02:26:23 [0.88h]   Fixed-AutoQ-compact-ep10 val  81.33  test  81.88  (26s)\n"}
+,{"stream_name":"stdout","time":3558.153813119,"data":"02:32:25 [0.98h]   SHAP seed 0 done\n"}
+,{"stream_name":"stdout","time":3558.153853082,"data":"02:32:25 [0.98h] seed 0 finished\n"}
+,{"stream_name":"stdout","time":3558.15385834,"data":"02:32:25 [0.98h] ===== seed 1 =====\n"}
+,{"stream_name":"stdout","time":3558.153861565,"data":"02:32:25 [0.98h]   -- QSTAR v2 protocol arm, seed 1\n"}
+,{"stream_name":"stdout","time":3563.352157481,"data":"02:32:30 [0.99h]   QS-Linear test 84.34   QS-MLP8 test 83.74  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":3600.274996056,"data":"02:33:07 [1.00h]   KetGPT-160               val  86.00  test@100  83.98  exact  83.92  (34s)\n"}
+,{"stream_name":"stdout","time":3709.969202541,"data":"02:34:56 [1.03h]   KetGPT-180               val  78.00  test@100  76.78  exact  77.24  (101s)\n"}
+,{"stream_name":"stdout","time":3788.330648938,"data":"02:36:15 [1.05h]   KetGPT-442               val  78.53  test@100  76.00  exact  76.52  (71s)\n"}
+,{"stream_name":"stdout","time":3964.292683601,"data":"02:39:11 [1.10h]   KetGPT-22                val  79.60  test@100  80.05  exact  80.24  (157s)\n"}
+,{"stream_name":"stdout","time":4003.032151008,"data":"02:39:50 [1.11h]   KetGPT-160-shottrain     val  84.80  test@100  83.51  exact  83.62  (36s)\n"}
+,{"stream_name":"stdout","time":4003.032185487,"data":"02:39:50 [1.11h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160\n"}
+,{"stream_name":"stdout","time":4005.027556058,"data":"02:39:52 [1.11h]   Linear                 val  82.40  test  82.91  (1s)\n"}
+,{"stream_name":"stdout","time":4006.484364149,"data":"02:39:53 [1.11h]   MLP-16                 val  82.93  test  82.73  (1s)\n"}
+,{"stream_name":"stdout","time":4012.655374707,"data":"02:39:59 [1.11h]   QTL-q4-L1              val  38.13  test  37.79  (6s)\n"}
+,{"stream_name":"stdout","time":4022.270870978,"data":"02:40:09 [1.11h]   QTL-q4-L2              val  30.13  test  29.87  (10s)\n"}
+,{"stream_name":"stdout","time":4038.720035201,"data":"02:40:25 [1.12h]   QTL-q4-L4              val  29.07  test  30.03  (16s)\n"}
+,{"stream_name":"stdout","time":4048.264962625,"data":"02:40:35 [1.12h]   QTL-q6-L1              val  34.53  test  32.57  (9s)\n"}
+,{"stream_name":"stdout","time":4063.475441603,"data":"02:40:50 [1.12h]   QTL-q6-L2              val  51.07  test  50.59  (15s)\n"}
+,{"stream_name":"stdout","time":4089.460157098,"data":"02:41:16 [1.13h]   QTL-q6-L4              val  50.80  test  51.14  (26s)\n"}
+,{"stream_name":"stdout","time":4104.334155859,"data":"02:41:31 [1.14h]   QTL-q8-L1              val  44.40  test  43.58  (14s)\n"}
+,{"stream_name":"stdout","time":4127.934972303,"data":"02:41:54 [1.14h]   QTL-q8-L2              val  47.87  test  45.47  (23s)\n"}
+,{"stream_name":"stdout","time":4169.173071131,"data":"02:42:36 [1.15h]   QTL-q8-L4              val  44.93  test  45.39  (40s)\n"}
+,{"stream_name":"stdout","time":4185.546822375,"data":"02:42:52 [1.16h]   AutoQ-main-0           val  75.73  test  75.75  (16s)\n"}
+,{"stream_name":"stdout","time":4202.81121707,"data":"02:43:09 [1.16h]   AutoQ-main-1           val  59.07  test  57.95  (16s)\n"}
+,{"stream_name":"stdout","time":4248.4828992,"data":"02:43:55 [1.18h]   AutoQ-main-2           val  55.60  test  55.10  (44s)\n"}
+,{"stream_name":"stdout","time":4283.059737402,"data":"02:44:30 [1.19h]   AutoQ-main-3           val  58.40  test  58.43  (33s)\n"}
+,{"stream_name":"stdout","time":4302.783290017,"data":"02:44:49 [1.19h]   AutoQ-main-4           val  78.80  test  78.59  (19s)\n"}
+,{"stream_name":"stdout","time":4334.680318516,"data":"02:45:21 [1.20h]   AutoQ-main-5           val  78.40  test  77.74  (31s)\n"}
+,{"stream_name":"stdout","time":4358.744131545,"data":"02:45:45 [1.21h]   AutoQ-main-6           val  69.60  test  68.63  (23s)\n"}
+,{"stream_name":"stdout","time":4379.348103164,"data":"02:46:06 [1.21h]   AutoQ-main-7           val  69.60  test  71.20  (20s)\n"}
+,{"stream_name":"stdout","time":4388.819949282,"data":"02:46:15 [1.21h]   AutoQ-compact-0        val  79.47  test  80.78  (9s)\n"}
+,{"stream_name":"stdout","time":4404.787799882,"data":"02:46:31 [1.22h]   AutoQ-compact-1        val  79.60  test  79.12  (15s)\n"}
+,{"stream_name":"stdout","time":4422.445288276,"data":"02:46:49 [1.22h]   AutoQ-compact-2        val  75.20  test  72.44  (17s)\n"}
+,{"stream_name":"stdout","time":4435.739635825,"data":"02:47:02 [1.23h]   AutoQ-compact-3        val  75.60  test  73.52  (13s)\n"}
+,{"stream_name":"stdout","time":4453.666667372,"data":"02:47:20 [1.23h]   AutoQ-compact-4        val  79.73  test  78.90  (17s)\n"}
+,{"stream_name":"stdout","time":4462.262053626,"data":"02:47:29 [1.23h]   AutoQ-compact-5        val  82.00  test  81.71  (8s)\n"}
+,{"stream_name":"stdout","time":4481.645564706,"data":"02:47:48 [1.24h]   AutoQ-compact-6        val  59.47  test  60.49  (19s)\n"}
+,{"stream_name":"stdout","time":4494.204030827,"data":"02:48:01 [1.24h]   AutoQ-compact-7        val  80.27  test  80.72  (12s)\n"}
+,{"stream_name":"stdout","time":4495.681022735,"data":"02:48:02 [1.24h]   MLP-matched            val  76.53  test  77.06  (1s)\n"}
+,{"stream_name":"stdout","time":4495.681060445,"data":"02:48:02 [1.24h]   calibration T=1.016 ECE 0.0104-\u003e0.0103\n"}
+,{"stream_name":"stdout","time":4515.153766771,"data":"02:48:22 [1.25h]   Fixed-AutoQ-main-ep5   val  80.67  test  80.34  (18s)\n"}
+,{"stream_name":"stdout","time":4553.111273899,"data":"02:49:00 [1.26h]   Fixed-AutoQ-main-ep10  val  78.67  test  79.63  (37s)\n"}
+,{"stream_name":"stdout","time":4566.492572618,"data":"02:49:13 [1.26h]   Fixed-AutoQ-compact-ep5 val  62.00  test  62.57  (13s)\n"}
+,{"stream_name":"stdout","time":4592.432438334,"data":"02:49:39 [1.27h]   Fixed-AutoQ-compact-ep10 val  83.73  test  83.75  (25s)\n"}
+,{"stream_name":"stdout","time":4990.197946617,"data":"02:56:17 [1.38h]   SHAP seed 1 done\n"}
+,{"stream_name":"stdout","time":4990.197997696,"data":"02:56:17 [1.38h] seed 1 finished\n"}
+,{"stream_name":"stdout","time":4990.198005182,"data":"02:56:17 [1.38h] ===== seed 2 =====\n"}
+,{"stream_name":"stdout","time":4990.198010119,"data":"02:56:17 [1.38h]   -- QSTAR v2 protocol arm, seed 2\n"}
+,{"stream_name":"stdout","time":4995.331846407,"data":"02:56:22 [1.38h]   QS-Linear test 84.66   QS-MLP8 test 81.36  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":5031.407136168,"data":"02:56:58 [1.39h]   KetGPT-160               val  88.00  test@100  84.44  exact  84.61  (33s)\n"}
+,{"stream_name":"stdout","time":5136.281854824,"data":"02:58:43 [1.42h]   KetGPT-180               val  82.93  test@100  80.57  exact  80.69  (97s)\n"}
+,{"stream_name":"stdout","time":5304.187429079,"data":"03:01:31 [1.47h]   KetGPT-22                val  82.40  test@100  78.87  exact  79.55  (150s)\n"}
+,{"stream_name":"stdout","time":5380.021510141,"data":"03:02:47 [1.49h]   KetGPT-442               val  81.60  test@100  78.19  exact  78.67  (69s)\n"}
+,{"stream_name":"stdout","time":5418.194861272,"data":"03:03:25 [1.50h]   KetGPT-160-shottrain     val  84.40  test@100  83.60  exact  83.64  (35s)\n"}
+,{"stream_name":"stdout","time":5418.194896803,"data":"03:03:25 [1.50h]   KetGPT pool [160, 180, 22, 442]: validation picks #160, test would pick #160\n"}
+,{"stream_name":"stdout","time":5420.11572038,"data":"03:03:27 [1.50h]   Linear                 val  86.00  test  84.68  (1s)\n"}
+,{"stream_name":"stdout","time":5421.565265061,"data":"03:03:28 [1.50h]   MLP-16                 val  84.13  test  82.75  (1s)\n"}
+,{"stream_name":"stdout","time":5427.595471767,"data":"03:03:34 [1.50h]   QTL-q4-L1              val  51.87  test  53.17  (6s)\n"}
+,{"stream_name":"stdout","time":5437.035446814,"data":"03:03:44 [1.51h]   QTL-q4-L2              val  42.40  test  40.23  (9s)\n"}
+,{"stream_name":"stdout","time":5453.283624782,"data":"03:04:00 [1.51h]   QTL-q4-L4              val  54.80  test  54.08  (16s)\n"}
+,{"stream_name":"stdout","time":5462.666585493,"data":"03:04:09 [1.51h]   QTL-q6-L1              val  24.00  test  22.24  (9s)\n"}
+,{"stream_name":"stdout","time":5477.563464401,"data":"03:04:24 [1.52h]   QTL-q6-L2              val  50.93  test  50.19  (15s)\n"}
+,{"stream_name":"stdout","time":5503.128353268,"data":"03:04:50 [1.52h]   QTL-q6-L4              val  59.07  test  56.21  (25s)\n"}
+,{"stream_name":"stdout","time":5517.430459687,"data":"03:05:04 [1.53h]   QTL-q8-L1              val  57.47  test  56.27  (14s)\n"}
+,{"stream_name":"stdout","time":5540.32230749,"data":"03:05:27 [1.53h]   QTL-q8-L2              val  39.20  test  38.25  (22s)\n"}
+,{"stream_name":"stdout","time":5580.813893382,"data":"03:06:07 [1.55h]   QTL-q8-L4              val  49.60  test  48.51  (39s)\n"}
+,{"stream_name":"stdout","time":5622.766299317,"data":"03:06:49 [1.56h]   AutoQ-main-0           val  71.60  test  69.52  (40s)\n"}
+,{"stream_name":"stdout","time":5669.655692739,"data":"03:07:36 [1.57h]   AutoQ-main-1           val  74.00  test  72.46  (45s)\n"}
+,{"stream_name":"stdout","time":5688.495411536,"data":"03:07:55 [1.58h]   AutoQ-main-2           val  77.20  test  75.72  (18s)\n"}
+,{"stream_name":"stdout","time":5732.53759792,"data":"03:08:39 [1.59h]   AutoQ-main-3           val  64.67  test  62.56  (42s)\n"}
+,{"stream_name":"stdout","time":5755.428671222,"data":"03:09:02 [1.59h]   AutoQ-main-4           val  80.67  test  78.55  (22s)\n"}
+,{"stream_name":"stdout","time":5796.13145955,"data":"03:09:43 [1.61h]   AutoQ-main-5           val  67.60  test  63.59  (39s)\n"}
+,{"stream_name":"stdout","time":5828.949206678,"data":"03:10:15 [1.61h]   AutoQ-main-6           val  82.00  test  79.91  (31s)\n"}
+,{"stream_name":"stdout","time":5852.930009537,"data":"03:10:39 [1.62h]   AutoQ-main-7           val  77.73  test  75.43  (23s)\n"}
+,{"stream_name":"stdout","time":5866.326598853,"data":"03:10:53 [1.62h]   AutoQ-compact-0        val  82.93  test  80.08  (13s)\n"}
+,{"stream_name":"stdout","time":5875.562741144,"data":"03:11:02 [1.63h]   AutoQ-compact-1        val  76.93  test  74.17  (9s)\n"}
+,{"stream_name":"stdout","time":5891.46872853,"data":"03:11:18 [1.63h]   AutoQ-compact-2        val  79.47  test  77.92  (15s)\n"}
+,{"stream_name":"stdout","time":5904.807196262,"data":"03:11:31 [1.64h]   AutoQ-compact-3        val  74.00  test  70.72  (13s)\n"}
+,{"stream_name":"stdout","time":5919.453781597,"data":"03:11:46 [1.64h]   AutoQ-compact-4        val  75.20  test  72.30  (14s)\n"}
+,{"stream_name":"stdout","time":5936.412562602,"data":"03:12:03 [1.64h]   AutoQ-compact-5        val  60.93  test  59.94  (16s)\n"}
+,{"stream_name":"stdout","time":5947.470824169,"data":"03:12:14 [1.65h]   AutoQ-compact-6        val  79.73  test  78.10  (11s)\n"}
+,{"stream_name":"stdout","time":5962.159578115,"data":"03:12:29 [1.65h]   AutoQ-compact-7        val  83.60  test  79.54  (14s)\n"}
+,{"stream_name":"stdout","time":5963.645145843,"data":"03:12:30 [1.65h]   MLP-matched            val  74.00  test  71.07  (1s)\n"}
+,{"stream_name":"stdout","time":5963.645245204,"data":"03:12:30 [1.65h]   calibration T=0.882 ECE 0.0118-\u003e0.0141\n"}
+,{"stream_name":"stdout","time":5983.439873482,"data":"03:12:50 [1.66h]   Fixed-AutoQ-main-ep5   val  81.60  test  80.15  (19s)\n"}
+,{"stream_name":"stdout","time":6021.287468755,"data":"03:13:28 [1.67h]   Fixed-AutoQ-main-ep10  val  84.80  test  82.15  (37s)\n"}
+,{"stream_name":"stdout","time":6035.048746179,"data":"03:13:42 [1.67h]   Fixed-AutoQ-compact-ep5 val  80.80  test  78.89  (13s)\n"}
+,{"stream_name":"stdout","time":6060.933864591,"data":"03:14:07 [1.68h]   Fixed-AutoQ-compact-ep10 val  85.73  test  82.84  (25s)\n"}
+,{"stream_name":"stdout","time":6678.077514901,"data":"03:24:25 [1.85h]   SHAP seed 2 done\n"}
+,{"stream_name":"stdout","time":6678.077553635,"data":"03:24:25 [1.85h] seed 2 finished\n"}
+,{"stream_name":"stdout","time":6678.077561524,"data":"03:24:25 [1.85h] ===== seed 3 =====\n"}
+,{"stream_name":"stdout","time":6678.077566292,"data":"03:24:25 [1.85h]   -- QSTAR v2 protocol arm, seed 3\n"}
+,{"stream_name":"stdout","time":6683.181181591,"data":"03:24:30 [1.85h]   QS-Linear test 84.29   QS-MLP8 test 83.75  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":6718.519419813,"data":"03:25:05 [1.86h]   KetGPT-160               val  84.67  test@100  83.97  exact  84.14  (32s)\n"}
+,{"stream_name":"stdout","time":6823.707505073,"data":"03:26:50 [1.89h]   KetGPT-180               val  84.40  test@100  83.39  exact  83.66  (97s)\n"}
+,{"stream_name":"stdout","time":6990.363828935,"data":"03:29:37 [1.94h]   KetGPT-22                val  79.33  test@100  78.95  exact  78.77  (149s)\n"}
+,{"stream_name":"stdout","time":7065.188798888,"data":"03:30:52 [1.96h]   KetGPT-442               val  82.53  test@100  81.14  exact  82.25  (68s)\n"}
+,{"stream_name":"stdout","time":7101.947759113,"data":"03:31:28 [1.97h]   KetGPT-160-shottrain     val  84.13  test@100  83.49  exact  83.45  (34s)\n"}
+,{"stream_name":"stdout","time":7101.947791786,"data":"03:31:28 [1.97h]   KetGPT pool [160, 180, 22, 442]: validation picks #160, test would pick #160\n"}
+,{"stream_name":"stdout","time":7103.861764024,"data":"03:31:30 [1.97h]   Linear                 val  82.80  test  83.12  (1s)\n"}
+,{"stream_name":"stdout","time":7105.307626578,"data":"03:31:32 [1.97h]   MLP-16                 val  84.40  test  83.76  (1s)\n"}
+,{"stream_name":"stdout","time":7111.132795872,"data":"03:31:38 [1.97h]   QTL-q4-L1              val  39.07  test  39.93  (6s)\n"}
+,{"stream_name":"stdout","time":7120.387825039,"data":"03:31:47 [1.97h]   QTL-q4-L2              val  37.73  test  38.25  (9s)\n"}
+,{"stream_name":"stdout","time":7136.210096703,"data":"03:32:03 [1.98h]   QTL-q4-L4              val  48.27  test  48.86  (16s)\n"}
+,{"stream_name":"stdout","time":7145.456664582,"data":"03:32:12 [1.98h]   QTL-q6-L1              val  40.13  test  39.52  (9s)\n"}
+,{"stream_name":"stdout","time":7159.980487979,"data":"03:32:27 [1.98h]   QTL-q6-L2              val  45.60  test  46.94  (14s)\n"}
+,{"stream_name":"stdout","time":7185.328307494,"data":"03:32:52 [1.99h]   QTL-q6-L4              val  48.27  test  49.77  (25s)\n"}
+,{"stream_name":"stdout","time":7199.607368773,"data":"03:33:06 [2.00h]   QTL-q8-L1              val  42.80  test  43.55  (14s)\n"}
+,{"stream_name":"stdout","time":7222.366208497,"data":"03:33:29 [2.00h]   QTL-q8-L2              val  45.87  test  46.18  (22s)\n"}
+,{"stream_name":"stdout","time":7261.992274156,"data":"03:34:09 [2.01h]   QTL-q8-L4              val  33.87  test  33.53  (38s)\n"}
+,{"stream_name":"stdout","time":7288.04276468,"data":"03:34:35 [2.02h]   AutoQ-main-0           val  75.60  test  76.01  (25s)\n"}
+,{"stream_name":"stdout","time":7310.297776744,"data":"03:34:57 [2.03h]   AutoQ-main-1           val  78.13  test  77.88  (21s)\n"}
+,{"stream_name":"stdout","time":7345.599927812,"data":"03:35:32 [2.04h]   AutoQ-main-2           val  71.33  test  72.59  (34s)\n"}
+,{"stream_name":"stdout","time":7365.80887324,"data":"03:35:52 [2.04h]   AutoQ-main-3           val  78.53  test  78.75  (19s)\n"}
+,{"stream_name":"stdout","time":7401.396717861,"data":"03:36:28 [2.05h]   AutoQ-main-4           val  42.13  test  42.09  (34s)\n"}
+,{"stream_name":"stdout","time":7427.95479739,"data":"03:36:54 [2.06h]   AutoQ-main-5           val  81.87  test  80.51  (26s)\n"}
+,{"stream_name":"stdout","time":7457.383265985,"data":"03:37:24 [2.07h]   AutoQ-main-6           val  63.33  test  65.26  (28s)\n"}
+,{"stream_name":"stdout","time":7499.776084163,"data":"03:38:06 [2.08h]   AutoQ-main-7           val  59.87  test  60.10  (41s)\n"}
+,{"stream_name":"stdout","time":7508.241163591,"data":"03:38:15 [2.08h]   AutoQ-compact-0        val  79.87  test  80.28  (8s)\n"}
+,{"stream_name":"stdout","time":7522.817467592,"data":"03:38:29 [2.09h]   AutoQ-compact-1        val  60.93  test  59.98  (14s)\n"}
+,{"stream_name":"stdout","time":7531.843403222,"data":"03:38:38 [2.09h]   AutoQ-compact-2        val  78.13  test  79.63  (9s)\n"}
+,{"stream_name":"stdout","time":7548.218669544,"data":"03:38:55 [2.09h]   AutoQ-compact-3        val  75.87  test  75.55  (16s)\n"}
+,{"stream_name":"stdout","time":7559.15379642,"data":"03:39:06 [2.10h]   AutoQ-compact-4        val  73.47  test  72.72  (11s)\n"}
+,{"stream_name":"stdout","time":7568.127594022,"data":"03:39:15 [2.10h]   AutoQ-compact-5        val  72.13  test  73.02  (9s)\n"}
+,{"stream_name":"stdout","time":7579.115935156,"data":"03:39:26 [2.10h]   AutoQ-compact-6        val  70.93  test  70.83  (11s)\n"}
+,{"stream_name":"stdout","time":7593.829231079,"data":"03:39:40 [2.10h]   AutoQ-compact-7        val  78.67  test  77.86  (14s)\n"}
+,{"stream_name":"stdout","time":7595.28265842,"data":"03:39:42 [2.11h]   MLP-matched            val  81.87  test  81.59  (1s)\n"}
+,{"stream_name":"stdout","time":7595.282693975,"data":"03:39:42 [2.11h]   calibration T=1.005 ECE 0.0115-\u003e0.0126\n"}
+,{"stream_name":"stdout","time":7614.031640751,"data":"03:40:01 [2.11h]   Fixed-AutoQ-main-ep5   val  46.13  test  45.17  (18s)\n"}
+,{"stream_name":"stdout","time":7650.420888499,"data":"03:40:37 [2.12h]   Fixed-AutoQ-main-ep10  val  81.47  test  82.25  (36s)\n"}
+,{"stream_name":"stdout","time":7663.179882337,"data":"03:40:50 [2.12h]   Fixed-AutoQ-compact-ep5 val  73.60  test  73.83  (12s)\n"}
+,{"stream_name":"stdout","time":7688.228689459,"data":"03:41:15 [2.13h]   Fixed-AutoQ-compact-ep10 val  79.47  test  80.11  (25s)\n"}
+,{"stream_name":"stdout","time":8150.758271775,"data":"03:48:57 [2.26h]   SHAP seed 3 done\n"}
+,{"stream_name":"stdout","time":8150.758312632,"data":"03:48:57 [2.26h] seed 3 finished\n"}
+,{"stream_name":"stdout","time":8150.758318821,"data":"03:48:57 [2.26h] ===== seed 4 =====\n"}
+,{"stream_name":"stdout","time":8150.758323642,"data":"03:48:57 [2.26h]   -- QSTAR v2 protocol arm, seed 4\n"}
+,{"stream_name":"stdout","time":8155.843199516,"data":"03:49:02 [2.26h]   QS-Linear test 85.04   QS-MLP8 test 83.54  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":8190.718241752,"data":"03:49:37 [2.27h]   KetGPT-160               val  83.07  test@100  82.71  exact  82.92  (32s)\n"}
+,{"stream_name":"stdout","time":8296.086046006,"data":"03:51:23 [2.30h]   KetGPT-180               val  83.87  test@100  83.22  exact  83.35  (97s)\n"}
+,{"stream_name":"stdout","time":8463.875872275,"data":"03:54:10 [2.35h]   KetGPT-22                val  79.33  test@100  78.71  exact  79.40  (150s)\n"}
+,{"stream_name":"stdout","time":8537.480470723,"data":"03:55:24 [2.37h]   KetGPT-442               val  80.80  test@100  78.31  exact  79.35  (67s)\n"}
+,{"stream_name":"stdout","time":8573.471626166,"data":"03:56:00 [2.38h]   KetGPT-160-shottrain     val  83.33  test@100  82.92  exact  83.05  (33s)\n"}
+,{"stream_name":"stdout","time":8573.471658423,"data":"03:56:00 [2.38h]   KetGPT pool [160, 180, 22, 442]: validation picks #180, test would pick #180\n"}
+,{"stream_name":"stdout","time":8575.372513385,"data":"03:56:02 [2.38h]   Linear                 val  80.93  test  80.89  (1s)\n"}
+,{"stream_name":"stdout","time":8576.806026231,"data":"03:56:03 [2.38h]   MLP-16                 val  84.80  test  83.59  (1s)\n"}
+,{"stream_name":"stdout","time":8582.554720876,"data":"03:56:09 [2.38h]   QTL-q4-L1              val  37.60  test  36.24  (6s)\n"}
+,{"stream_name":"stdout","time":8591.549279409,"data":"03:56:18 [2.38h]   QTL-q4-L2              val  34.00  test  35.11  (9s)\n"}
+,{"stream_name":"stdout","time":8607.004223437,"data":"03:56:34 [2.39h]   QTL-q4-L4              val  23.33  test  22.85  (15s)\n"}
+,{"stream_name":"stdout","time":8616.082847704,"data":"03:56:43 [2.39h]   QTL-q6-L1              val  48.93  test  48.74  (9s)\n"}
+,{"stream_name":"stdout","time":8630.390800782,"data":"03:56:57 [2.39h]   QTL-q6-L2              val  66.67  test  67.57  (14s)\n"}
+,{"stream_name":"stdout","time":8655.302324764,"data":"03:57:22 [2.40h]   QTL-q6-L4              val  53.33  test  53.87  (25s)\n"}
+,{"stream_name":"stdout","time":8669.412854879,"data":"03:57:36 [2.40h]   QTL-q8-L1              val  41.33  test  40.08  (14s)\n"}
+,{"stream_name":"stdout","time":8691.884413831,"data":"03:57:58 [2.41h]   QTL-q8-L2              val  72.80  test  70.61  (22s)\n"}
+,{"stream_name":"stdout","time":8731.009558937,"data":"03:58:38 [2.42h]   QTL-q8-L4              val  38.13  test  38.09  (38s)\n"}
+,{"stream_name":"stdout","time":8748.455301218,"data":"03:58:55 [2.43h]   AutoQ-main-0           val  74.40  test  73.40  (17s)\n"}
+,{"stream_name":"stdout","time":8774.458311249,"data":"03:59:21 [2.43h]   AutoQ-main-1           val  77.73  test  76.84  (25s)\n"}
+,{"stream_name":"stdout","time":8794.530862385,"data":"03:59:41 [2.44h]   AutoQ-main-2           val  77.87  test  76.69  (19s)\n"}
+,{"stream_name":"stdout","time":8810.657983281,"data":"03:59:57 [2.44h]   AutoQ-main-3           val  71.60  test  71.01  (15s)\n"}
+,{"stream_name":"stdout","time":8851.938769033,"data":"04:00:38 [2.45h]   AutoQ-main-4           val  61.73  test  60.72  (39s)\n"}
+,{"stream_name":"stdout","time":8869.995068114,"data":"04:00:57 [2.46h]   AutoQ-main-5           val  81.73  test  81.05  (17s)\n"}
+,{"stream_name":"stdout","time":8893.356936614,"data":"04:01:20 [2.47h]   AutoQ-main-6           val  81.87  test  81.61  (22s)\n"}
+,{"stream_name":"stdout","time":8923.962453288,"data":"04:01:50 [2.47h]   AutoQ-main-7           val  71.87  test  70.44  (29s)\n"}
+,{"stream_name":"stdout","time":8936.768756495,"data":"04:02:03 [2.48h]   AutoQ-compact-0        val  59.20  test  60.09  (12s)\n"}
+,{"stream_name":"stdout","time":8953.7627447,"data":"04:02:20 [2.48h]   AutoQ-compact-1        val  79.20  test  78.99  (16s)\n"}
+,{"stream_name":"stdout","time":8961.900232841,"data":"04:02:28 [2.48h]   AutoQ-compact-2        val  80.93  test  79.89  (8s)\n"}
+,{"stream_name":"stdout","time":8970.644574181,"data":"04:02:37 [2.49h]   AutoQ-compact-3        val  64.93  test  63.50  (8s)\n"}
+,{"stream_name":"stdout","time":8984.954542417,"data":"04:02:51 [2.49h]   AutoQ-compact-4        val  72.40  test  71.83  (14s)\n"}
+,{"stream_name":"stdout","time":8999.221273799,"data":"04:03:06 [2.50h]   AutoQ-compact-5        val  81.47  test  82.85  (14s)\n"}
+,{"stream_name":"stdout","time":9014.432420548,"data":"04:03:21 [2.50h]   AutoQ-compact-6        val  64.27  test  63.94  (15s)\n"}
+,{"stream_name":"stdout","time":9027.121016651,"data":"04:03:34 [2.50h]   AutoQ-compact-7        val  80.80  test  79.15  (12s)\n"}
+,{"stream_name":"stdout","time":9028.558201529,"data":"04:03:35 [2.50h]   MLP-matched            val  77.07  test  77.96  (1s)\n"}
+,{"stream_name":"stdout","time":9028.558236898,"data":"04:03:35 [2.50h]   calibration T=0.924 ECE 0.0191-\u003e0.0101\n"}
+,{"stream_name":"stdout","time":9047.214401669,"data":"04:03:54 [2.51h]   Fixed-AutoQ-main-ep5   val  72.53  test  73.14  (18s)\n"}
+,{"stream_name":"stdout","time":9083.213188369,"data":"04:04:30 [2.52h]   Fixed-AutoQ-main-ep10  val  81.20  test  82.93  (35s)\n"}
+,{"stream_name":"stdout","time":9095.848647013,"data":"04:04:42 [2.52h]   Fixed-AutoQ-compact-ep5 val  79.47  test  78.69  (12s)\n"}
+,{"stream_name":"stdout","time":9120.759807333,"data":"04:05:07 [2.53h]   Fixed-AutoQ-compact-ep10 val  67.73  test  68.02  (24s)\n"}
+,{"stream_name":"stdout","time":9594.658055182,"data":"04:13:01 [2.66h]   SHAP seed 4 done\n"}
+,{"stream_name":"stdout","time":9594.658099086,"data":"04:13:01 [2.66h] seed 4 finished\n"}
+,{"stream_name":"stdout","time":9594.658116931,"data":"04:13:01 [2.66h] ===== seed 5 =====\n"}
+,{"stream_name":"stdout","time":9594.658121146,"data":"04:13:01 [2.66h]   -- QSTAR v2 protocol arm, seed 5\n"}
+,{"stream_name":"stdout","time":9599.722316084,"data":"04:13:06 [2.66h]   QS-Linear test 84.74   QS-MLP8 test 83.68  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":9634.472367745,"data":"04:13:41 [2.67h]   KetGPT-160               val  86.13  test@100  83.65  exact  83.62  (32s)\n"}
+,{"stream_name":"stdout","time":9739.167415823,"data":"04:15:26 [2.70h]   KetGPT-180               val  84.53  test@100  82.28  exact  82.46  (97s)\n"}
+,{"stream_name":"stdout","time":9814.243421482,"data":"04:16:41 [2.72h]   KetGPT-442               val  82.67  test@100  80.65  exact  81.23  (68s)\n"}
+,{"stream_name":"stdout","time":9983.608457161,"data":"04:19:30 [2.77h]   KetGPT-22                val  83.60  test@100  81.70  exact  81.99  (151s)\n"}
+,{"stream_name":"stdout","time":10020.64497712,"data":"04:20:07 [2.78h]   KetGPT-160-shottrain     val  84.40  test@100  83.83  exact  83.81  (34s)\n"}
+,{"stream_name":"stdout","time":10020.645014135,"data":"04:20:07 [2.78h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160\n"}
+,{"stream_name":"stdout","time":10022.590415817,"data":"04:20:09 [2.78h]   Linear                 val  84.53  test  82.07  (1s)\n"}
+,{"stream_name":"stdout","time":10024.05172884,"data":"04:20:11 [2.78h]   MLP-16                 val  83.47  test  82.35  (1s)\n"}
+,{"stream_name":"stdout","time":10029.901405039,"data":"04:20:16 [2.78h]   QTL-q4-L1              val  21.33  test  21.28  (6s)\n"}
+,{"stream_name":"stdout","time":10039.136769978,"data":"04:20:26 [2.78h]   QTL-q4-L2              val  40.80  test  39.90  (9s)\n"}
+,{"stream_name":"stdout","time":10055.133187991,"data":"04:20:42 [2.79h]   QTL-q4-L4              val  42.27  test  40.70  (16s)\n"}
+,{"stream_name":"stdout","time":10064.444829835,"data":"04:20:51 [2.79h]   QTL-q6-L1              val  41.07  test  39.38  (9s)\n"}
+,{"stream_name":"stdout","time":10079.340808199,"data":"04:21:06 [2.80h]   QTL-q6-L2              val  32.40  test  32.28  (15s)\n"}
+,{"stream_name":"stdout","time":10104.87519674,"data":"04:21:31 [2.80h]   QTL-q6-L4              val  65.33  test  63.34  (25s)\n"}
+,{"stream_name":"stdout","time":10119.152436146,"data":"04:21:46 [2.81h]   QTL-q8-L1              val  42.40  test  41.39  (14s)\n"}
+,{"stream_name":"stdout","time":10142.07243385,"data":"04:22:09 [2.81h]   QTL-q8-L2              val  30.53  test  30.35  (22s)\n"}
+,{"stream_name":"stdout","time":10181.879331652,"data":"04:22:48 [2.82h]   QTL-q8-L4              val  52.53  test  50.87  (39s)\n"}
+,{"stream_name":"stdout","time":10199.395379143,"data":"04:23:06 [2.83h]   AutoQ-main-0           val  60.40  test  59.76  (17s)\n"}
+,{"stream_name":"stdout","time":10234.061859991,"data":"04:23:41 [2.84h]   AutoQ-main-1           val  45.47  test  43.89  (33s)\n"}
+,{"stream_name":"stdout","time":10249.888512472,"data":"04:23:56 [2.84h]   AutoQ-main-2           val  76.13  test  73.66  (15s)\n"}
+,{"stream_name":"stdout","time":10282.678981576,"data":"04:24:29 [2.85h]   AutoQ-main-3           val  71.33  test  71.36  (31s)\n"}
+,{"stream_name":"stdout","time":10299.00966402,"data":"04:24:46 [2.86h]   AutoQ-main-4           val  70.40  test  69.02  (16s)\n"}
+,{"stream_name":"stdout","time":10326.260343752,"data":"04:25:13 [2.86h]   AutoQ-main-5           val  72.53  test  72.86  (26s)\n"}
+,{"stream_name":"stdout","time":10345.746936368,"data":"04:25:32 [2.87h]   AutoQ-main-6           val  62.13  test  60.06  (19s)\n"}
+,{"stream_name":"stdout","time":10378.453496549,"data":"04:26:05 [2.88h]   AutoQ-main-7           val  63.60  test  60.93  (31s)\n"}
+,{"stream_name":"stdout","time":10388.183015151,"data":"04:26:15 [2.88h]   AutoQ-compact-0        val  82.80  test  80.71  (9s)\n"}
+,{"stream_name":"stdout","time":10402.522046592,"data":"04:26:29 [2.89h]   AutoQ-compact-1        val  42.13  test  40.66  (14s)\n"}
+,{"stream_name":"stdout","time":10413.820978628,"data":"04:26:40 [2.89h]   AutoQ-compact-2        val  81.20  test  80.29  (11s)\n"}
+,{"stream_name":"stdout","time":10424.559933828,"data":"04:26:51 [2.89h]   AutoQ-compact-3        val  75.60  test  74.64  (10s)\n"}
+,{"stream_name":"stdout","time":10441.280111269,"data":"04:27:08 [2.90h]   AutoQ-compact-4        val  73.33  test  71.26  (16s)\n"}
+,{"stream_name":"stdout","time":10450.244915911,"data":"04:27:17 [2.90h]   AutoQ-compact-5        val  82.13  test  81.52  (9s)\n"}
+,{"stream_name":"stdout","time":10464.039547592,"data":"04:27:31 [2.90h]   AutoQ-compact-6        val  65.87  test  66.40  (13s)\n"}
+,{"stream_name":"stdout","time":10472.459407521,"data":"04:27:39 [2.90h]   AutoQ-compact-7        val  80.93  test  77.03  (8s)\n"}
+,{"stream_name":"stdout","time":10473.923379798,"data":"04:27:40 [2.90h]   MLP-matched            val  82.00  test  79.58  (1s)\n"}
+,{"stream_name":"stdout","time":10473.923416343,"data":"04:27:41 [2.90h]   calibration T=0.919 ECE 0.0196-\u003e0.0114\n"}
+,{"stream_name":"stdout","time":10492.763459435,"data":"04:27:59 [2.91h]   Fixed-AutoQ-main-ep5   val  80.80  test  81.02  (18s)\n"}
+,{"stream_name":"stdout","time":10529.286190567,"data":"04:28:36 [2.92h]   Fixed-AutoQ-main-ep10  val  84.27  test  82.14  (36s)\n"}
+,{"stream_name":"stdout","time":10542.071884947,"data":"04:28:49 [2.92h]   Fixed-AutoQ-compact-ep5 val  74.53  test  73.11  (12s)\n"}
+,{"stream_name":"stdout","time":10567.128018927,"data":"04:29:14 [2.93h]   Fixed-AutoQ-compact-ep10 val  74.80  test  72.36  (25s)\n"}
+,{"stream_name":"stdout","time":10568.095208654,"data":"04:29:15 [2.93h] seed 5 finished\n"}
+,{"stream_name":"stdout","time":10568.095247626,"data":"04:29:15 [2.93h] ===== seed 6 =====\n"}
+,{"stream_name":"stdout","time":10568.095278336,"data":"04:29:15 [2.93h]   -- QSTAR v2 protocol arm, seed 6\n"}
+,{"stream_name":"stdout","time":10573.215080688,"data":"04:29:20 [2.93h]   QS-Linear test 84.68   QS-MLP8 test 81.77  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":10608.103834954,"data":"04:29:55 [2.94h]   KetGPT-160               val  86.00  test@100  84.56  exact  84.82  (32s)\n"}
+,{"stream_name":"stdout","time":10712.935272656,"data":"04:31:39 [2.97h]   KetGPT-180               val  85.20  test@100  83.63  exact  83.65  (97s)\n"}
+,{"stream_name":"stdout","time":10786.556316146,"data":"04:32:53 [2.99h]   KetGPT-442               val  79.47  test@100  79.87  exact  80.19  (67s)\n"}
+,{"stream_name":"stdout","time":10952.525034281,"data":"04:35:39 [3.04h]   KetGPT-22                val  80.53  test@100  79.65  exact  80.41  (149s)\n"}
+,{"stream_name":"stdout","time":10988.560654029,"data":"04:36:15 [3.05h]   KetGPT-160-shottrain     val  86.53  test@100  84.97  exact  85.02  (33s)\n"}
+,{"stream_name":"stdout","time":10988.560692317,"data":"04:36:15 [3.05h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160\n"}
+,{"stream_name":"stdout","time":10990.461104595,"data":"04:36:17 [3.05h]   Linear                 val  80.00  test  80.48  (1s)\n"}
+,{"stream_name":"stdout","time":10991.895126505,"data":"04:36:18 [3.05h]   MLP-16                 val  82.40  test  81.62  (1s)\n"}
+,{"stream_name":"stdout","time":10997.607035415,"data":"04:36:24 [3.05h]   QTL-q4-L1              val  51.47  test  49.59  (6s)\n"}
+,{"stream_name":"stdout","time":11006.606235297,"data":"04:36:33 [3.05h]   QTL-q4-L2              val  49.07  test  50.55  (9s)\n"}
+,{"stream_name":"stdout","time":11022.169508466,"data":"04:36:49 [3.06h]   QTL-q4-L4              val  57.33  test  56.96  (15s)\n"}
+,{"stream_name":"stdout","time":11031.150888705,"data":"04:36:58 [3.06h]   QTL-q6-L1              val  30.13  test  30.24  (9s)\n"}
+,{"stream_name":"stdout","time":11045.48612583,"data":"04:37:12 [3.06h]   QTL-q6-L2              val  41.47  test  38.64  (14s)\n"}
+,{"stream_name":"stdout","time":11070.357969409,"data":"04:37:37 [3.07h]   QTL-q6-L4              val  41.87  test  41.65  (25s)\n"}
+,{"stream_name":"stdout","time":11084.378595688,"data":"04:37:51 [3.07h]   QTL-q8-L1              val  38.40  test  38.41  (14s)\n"}
+,{"stream_name":"stdout","time":11106.842283166,"data":"04:38:13 [3.08h]   QTL-q8-L2              val  47.33  test  45.91  (22s)\n"}
+,{"stream_name":"stdout","time":11145.9383424,"data":"04:38:52 [3.09h]   QTL-q8-L4              val  54.00  test  56.04  (38s)\n"}
+,{"stream_name":"stdout","time":11191.407290848,"data":"04:39:38 [3.10h]   AutoQ-main-0           val  79.07  test  79.43  (43s)\n"}
+,{"stream_name":"stdout","time":11213.925407229,"data":"04:40:00 [3.11h]   AutoQ-main-1           val  70.93  test  72.09  (22s)\n"}
+,{"stream_name":"stdout","time":11248.91901065,"data":"04:40:35 [3.12h]   AutoQ-main-2           val  74.13  test  73.75  (34s)\n"}
+,{"stream_name":"stdout","time":11284.817791874,"data":"04:41:11 [3.13h]   AutoQ-main-3           val  72.67  test  72.50  (34s)\n"}
+,{"stream_name":"stdout","time":11315.880764172,"data":"04:41:42 [3.14h]   AutoQ-main-4           val  78.93  test  76.77  (30s)\n"}
+,{"stream_name":"stdout","time":11333.169044817,"data":"04:42:00 [3.14h]   AutoQ-main-5           val  64.80  test  64.11  (17s)\n"}
+,{"stream_name":"stdout","time":11361.33459178,"data":"04:42:28 [3.15h]   AutoQ-main-6           val  73.20  test  72.55  (27s)\n"}
+,{"stream_name":"stdout","time":11385.092990108,"data":"04:42:52 [3.16h]   AutoQ-main-7           val  64.27  test  63.46  (23s)\n"}
+,{"stream_name":"stdout","time":11402.0018959,"data":"04:43:09 [3.16h]   AutoQ-compact-0        val  77.73  test  78.59  (16s)\n"}
+,{"stream_name":"stdout","time":11417.492597176,"data":"04:43:24 [3.17h]   AutoQ-compact-1        val  67.73  test  65.69  (15s)\n"}
+,{"stream_name":"stdout","time":11432.881305452,"data":"04:43:39 [3.17h]   AutoQ-compact-2        val  48.00  test  48.49  (15s)\n"}
+,{"stream_name":"stdout","time":11442.266828935,"data":"04:43:49 [3.17h]   AutoQ-compact-3        val  76.67  test  75.45  (9s)\n"}
+,{"stream_name":"stdout","time":11452.726224596,"data":"04:43:59 [3.18h]   AutoQ-compact-4        val  72.00  test  70.16  (10s)\n"}
+,{"stream_name":"stdout","time":11465.753827183,"data":"04:44:12 [3.18h]   AutoQ-compact-5        val  69.87  test  69.10  (12s)\n"}
+,{"stream_name":"stdout","time":11474.571114615,"data":"04:44:21 [3.18h]   AutoQ-compact-6        val  83.87  test  83.29  (8s)\n"}
+,{"stream_name":"stdout","time":11491.922167323,"data":"04:44:38 [3.19h]   AutoQ-compact-7        val  78.67  test  77.28  (17s)\n"}
+,{"stream_name":"stdout","time":11493.366075298,"data":"04:44:40 [3.19h]   MLP-matched            val  84.67  test  84.05  (1s)\n"}
+,{"stream_name":"stdout","time":11493.36611308,"data":"04:44:40 [3.19h]   calibration T=0.930 ECE 0.0401-\u003e0.0260\n"}
+,{"stream_name":"stdout","time":11511.937679381,"data":"04:44:58 [3.19h]   Fixed-AutoQ-main-ep5   val  77.60  test  78.30  (18s)\n"}
+,{"stream_name":"stdout","time":11548.581930438,"data":"04:45:35 [3.20h]   Fixed-AutoQ-main-ep10  val  65.47  test  66.28  (36s)\n"}
+,{"stream_name":"stdout","time":11561.591585959,"data":"04:45:48 [3.21h]   Fixed-AutoQ-compact-ep5 val  74.53  test  75.12  (13s)\n"}
+,{"stream_name":"stdout","time":11587.215541444,"data":"04:46:14 [3.21h]   Fixed-AutoQ-compact-ep10 val  75.47  test  77.21  (25s)\n"}
+,{"stream_name":"stdout","time":11589.42485859,"data":"04:46:16 [3.21h] seed 6 finished\n"}
+,{"stream_name":"stdout","time":11589.424913085,"data":"04:46:16 [3.21h] ===== seed 7 =====\n"}
+,{"stream_name":"stdout","time":11589.424919189,"data":"04:46:16 [3.21h]   -- QSTAR v2 protocol arm, seed 7\n"}
+,{"stream_name":"stdout","time":11594.524549655,"data":"04:46:21 [3.22h]   QS-Linear test 83.74   QS-MLP8 test 83.28  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":11629.319945308,"data":"04:46:56 [3.23h]   KetGPT-160               val  87.07  test@100  84.20  exact  84.17  (32s)\n"}
+,{"stream_name":"stdout","time":11733.752221447,"data":"04:48:40 [3.25h]   KetGPT-180               val  85.87  test@100  83.12  exact  83.32  (97s)\n"}
+,{"stream_name":"stdout","time":11900.571949666,"data":"04:51:27 [3.30h]   KetGPT-22                val  83.60  test@100  80.42  exact  81.40  (149s)\n"}
+,{"stream_name":"stdout","time":11973.673523109,"data":"04:52:40 [3.32h]   KetGPT-442               val  83.33  test@100  80.05  exact  80.28  (66s)\n"}
+,{"stream_name":"stdout","time":12009.549560311,"data":"04:53:16 [3.33h]   KetGPT-160-shottrain     val  86.93  test@100  84.00  exact  84.02  (33s)\n"}
+,{"stream_name":"stdout","time":12009.549606148,"data":"04:53:16 [3.33h]   KetGPT pool [160, 180, 22, 442]: validation picks #160, test would pick #160\n"}
+,{"stream_name":"stdout","time":12011.465597547,"data":"04:53:18 [3.33h]   Linear                 val  69.33  test  68.81  (1s)\n"}
+,{"stream_name":"stdout","time":12012.897187256,"data":"04:53:19 [3.33h]   MLP-16                 val  85.20  test  82.70  (1s)\n"}
+,{"stream_name":"stdout","time":12018.654966414,"data":"04:53:25 [3.33h]   QTL-q4-L1              val  33.73  test  33.71  (6s)\n"}
+,{"stream_name":"stdout","time":12027.873267206,"data":"04:53:34 [3.34h]   QTL-q4-L2              val  48.00  test  47.07  (9s)\n"}
+,{"stream_name":"stdout","time":12043.286990916,"data":"04:53:50 [3.34h]   QTL-q4-L4              val  52.67  test  52.96  (15s)\n"}
+,{"stream_name":"stdout","time":12052.210108793,"data":"04:53:59 [3.34h]   QTL-q6-L1              val  42.40  test  43.14  (9s)\n"}
+,{"stream_name":"stdout","time":12066.386309954,"data":"04:54:13 [3.35h]   QTL-q6-L2              val  41.33  test  40.72  (14s)\n"}
+,{"stream_name":"stdout","time":12091.330340067,"data":"04:54:38 [3.35h]   QTL-q6-L4              val  42.53  test  42.49  (25s)\n"}
+,{"stream_name":"stdout","time":12105.274933429,"data":"04:54:52 [3.36h]   QTL-q8-L1              val  51.73  test  53.78  (13s)\n"}
+,{"stream_name":"stdout","time":12127.744820545,"data":"04:55:14 [3.36h]   QTL-q8-L2              val  58.00  test  57.34  (22s)\n"}
+,{"stream_name":"stdout","time":12166.679352114,"data":"04:55:53 [3.38h]   QTL-q8-L4              val  51.20  test  49.14  (38s)\n"}
+,{"stream_name":"stdout","time":12201.446689364,"data":"04:56:28 [3.38h]   AutoQ-main-0           val  63.07  test  62.60  (33s)\n"}
+,{"stream_name":"stdout","time":12230.851194336,"data":"04:56:57 [3.39h]   AutoQ-main-1           val  79.33  test  77.32  (28s)\n"}
+,{"stream_name":"stdout","time":12275.936224883,"data":"04:57:42 [3.41h]   AutoQ-main-2           val  59.87  test  59.06  (43s)\n"}
+,{"stream_name":"stdout","time":12309.881603185,"data":"04:58:16 [3.41h]   AutoQ-main-3           val  61.73  test  60.27  (32s)\n"}
+,{"stream_name":"stdout","time":12342.754512151,"data":"04:58:49 [3.42h]   AutoQ-main-4           val  64.00  test  63.54  (32s)\n"}
+,{"stream_name":"stdout","time":12362.961841734,"data":"04:59:09 [3.43h]   AutoQ-main-5           val  75.20  test  75.13  (19s)\n"}
+,{"stream_name":"stdout","time":12393.049769348,"data":"04:59:40 [3.44h]   AutoQ-main-6           val  72.67  test  70.20  (29s)\n"}
+,{"stream_name":"stdout","time":12432.57258443,"data":"05:00:19 [3.45h]   AutoQ-main-7           val  78.13  test  77.36  (38s)\n"}
+,{"stream_name":"stdout","time":12447.994098512,"data":"05:00:35 [3.45h]   AutoQ-compact-0        val  82.67  test  81.21  (15s)\n"}
+,{"stream_name":"stdout","time":12460.694952386,"data":"05:00:47 [3.46h]   AutoQ-compact-1        val  72.53  test  70.99  (12s)\n"}
+,{"stream_name":"stdout","time":12475.491814531,"data":"05:01:02 [3.46h]   AutoQ-compact-2        val  72.53  test  71.42  (14s)\n"}
+,{"stream_name":"stdout","time":12485.94793353,"data":"05:01:12 [3.46h]   AutoQ-compact-3        val  82.67  test  81.19  (10s)\n"}
+,{"stream_name":"stdout","time":12498.260074724,"data":"05:01:25 [3.47h]   AutoQ-compact-4        val  82.00  test  78.32  (12s)\n"}
+,{"stream_name":"stdout","time":12513.291361259,"data":"05:01:40 [3.47h]   AutoQ-compact-5        val  84.00  test  82.43  (14s)\n"}
+,{"stream_name":"stdout","time":12524.617162487,"data":"05:01:51 [3.47h]   AutoQ-compact-6        val  81.20  test  79.14  (11s)\n"}
+,{"stream_name":"stdout","time":12540.338030296,"data":"05:02:07 [3.48h]   AutoQ-compact-7        val  75.60  test  75.14  (15s)\n"}
+,{"stream_name":"stdout","time":12541.826434498,"data":"05:02:08 [3.48h]   MLP-matched            val  74.80  test  73.45  (1s)\n"}
+,{"stream_name":"stdout","time":12541.826471662,"data":"05:02:08 [3.48h]   calibration T=0.648 ECE 0.0694-\u003e0.0308\n"}
+,{"stream_name":"stdout","time":12560.907199152,"data":"05:02:27 [3.48h]   Fixed-AutoQ-main-ep5   val  73.73  test  72.10  (18s)\n"}
+,{"stream_name":"stdout","time":12598.125709001,"data":"05:03:05 [3.49h]   Fixed-AutoQ-main-ep10  val  86.53  test  82.66  (36s)\n"}
+,{"stream_name":"stdout","time":12611.199145119,"data":"05:03:18 [3.50h]   Fixed-AutoQ-compact-ep5 val  79.47  test  78.42  (13s)\n"}
+,{"stream_name":"stdout","time":12636.912547584,"data":"05:03:43 [3.51h]   Fixed-AutoQ-compact-ep10 val  80.80  test  80.15  (25s)\n"}
+,{"stream_name":"stdout","time":12638.390817251,"data":"05:03:45 [3.51h] seed 7 finished\n"}
+,{"stream_name":"stdout","time":12638.390854518,"data":"05:03:45 [3.51h] ===== seed 8 =====\n"}
+,{"stream_name":"stdout","time":12638.390860818,"data":"05:03:45 [3.51h]   -- QSTAR v2 protocol arm, seed 8\n"}
+,{"stream_name":"stdout","time":12643.486352729,"data":"05:03:50 [3.51h]   QS-Linear test 84.71   QS-MLP8 test 83.83  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":12680.464400777,"data":"05:04:27 [3.52h]   KetGPT-160               val  84.40  test@100  84.41  exact  84.41  (34s)\n"}
+,{"stream_name":"stdout","time":12790.192077725,"data":"05:06:17 [3.55h]   KetGPT-180               val  83.33  test@100  82.53  exact  82.65  (102s)\n"}
+,{"stream_name":"stdout","time":12866.2370084,"data":"05:07:33 [3.57h]   KetGPT-442               val  75.33  test@100  73.16  exact  74.13  (69s)\n"}
+,{"stream_name":"stdout","time":13033.688442985,"data":"05:10:20 [3.62h]   KetGPT-22                val  80.13  test@100  79.01  exact  80.44  (149s)\n"}
+,{"stream_name":"stdout","time":13069.683028341,"data":"05:10:56 [3.63h]   KetGPT-160-shottrain     val  81.73  test@100  81.97  exact  81.70  (33s)\n"}
+,{"stream_name":"stdout","time":13069.68306761,"data":"05:10:56 [3.63h]   KetGPT pool [160, 180, 442, 22]: validation picks #160, test would pick #160\n"}
+,{"stream_name":"stdout","time":13071.57879908,"data":"05:10:58 [3.63h]   Linear                 val  82.27  test  81.97  (1s)\n"}
+,{"stream_name":"stdout","time":13073.023612021,"data":"05:11:00 [3.63h]   MLP-16                 val  84.13  test  82.49  (1s)\n"}
+,{"stream_name":"stdout","time":13078.72130156,"data":"05:11:05 [3.63h]   QTL-q4-L1              val  35.07  test  36.43  (6s)\n"}
+,{"stream_name":"stdout","time":13087.826182775,"data":"05:11:14 [3.63h]   QTL-q4-L2              val  56.80  test  55.29  (9s)\n"}
+,{"stream_name":"stdout","time":13103.364310189,"data":"05:11:30 [3.64h]   QTL-q4-L4              val  27.20  test  25.79  (15s)\n"}
+,{"stream_name":"stdout","time":13112.376409699,"data":"05:11:39 [3.64h]   QTL-q6-L1              val  46.27  test  44.97  (9s)\n"}
+,{"stream_name":"stdout","time":13127.03058687,"data":"05:11:54 [3.64h]   QTL-q6-L2              val  65.60  test  66.32  (14s)\n"}
+,{"stream_name":"stdout","time":13152.052078821,"data":"05:12:19 [3.65h]   QTL-q6-L4              val  48.27  test  47.41  (25s)\n"}
+,{"stream_name":"stdout","time":13166.220166905,"data":"05:12:33 [3.65h]   QTL-q8-L1              val  37.60  test  36.94  (14s)\n"}
+,{"stream_name":"stdout","time":13188.789347588,"data":"05:12:55 [3.66h]   QTL-q8-L2              val  68.80  test  70.62  (22s)\n"}
+,{"stream_name":"stdout","time":13228.015113324,"data":"05:13:35 [3.67h]   QTL-q8-L4              val  46.00  test  45.22  (38s)\n"}
+,{"stream_name":"stdout","time":13257.426137333,"data":"05:14:04 [3.68h]   AutoQ-main-0           val  76.53  test  76.85  (28s)\n"}
+,{"stream_name":"stdout","time":13280.174332788,"data":"05:14:27 [3.68h]   AutoQ-main-1           val  80.13  test  80.26  (22s)\n"}
+,{"stream_name":"stdout","time":13310.119707017,"data":"05:14:57 [3.69h]   AutoQ-main-2           val  70.40  test  71.42  (29s)\n"}
+,{"stream_name":"stdout","time":13333.95841155,"data":"05:15:20 [3.70h]   AutoQ-main-3           val  52.27  test  49.77  (23s)\n"}
+,{"stream_name":"stdout","time":13377.047712168,"data":"05:16:04 [3.71h]   AutoQ-main-4           val  75.20  test  74.14  (41s)\n"}
+,{"stream_name":"stdout","time":13398.750610361,"data":"05:16:25 [3.72h]   AutoQ-main-5           val  32.00  test  31.97  (21s)\n"}
+,{"stream_name":"stdout","time":13431.417837083,"data":"05:16:58 [3.73h]   AutoQ-main-6           val  72.67  test  74.12  (31s)\n"}
+,{"stream_name":"stdout","time":13452.306223568,"data":"05:17:19 [3.73h]   AutoQ-main-7           val  80.67  test  81.70  (20s)\n"}
+,{"stream_name":"stdout","time":13464.136704579,"data":"05:17:31 [3.74h]   AutoQ-compact-0        val  75.87  test  77.10  (11s)\n"}
+,{"stream_name":"stdout","time":13478.815366465,"data":"05:17:45 [3.74h]   AutoQ-compact-1        val  69.60  test  72.52  (14s)\n"}
+,{"stream_name":"stdout","time":13487.815544471,"data":"05:17:54 [3.74h]   AutoQ-compact-2        val  77.47  test  77.94  (9s)\n"}
+,{"stream_name":"stdout","time":13498.928542293,"data":"05:18:05 [3.75h]   AutoQ-compact-3        val  81.33  test  81.11  (11s)\n"}
+,{"stream_name":"stdout","time":13507.37548451,"data":"05:18:14 [3.75h]   AutoQ-compact-4        val  76.80  test  75.93  (8s)\n"}
+,{"stream_name":"stdout","time":13524.258667088,"data":"05:18:31 [3.75h]   AutoQ-compact-5        val  80.93  test  80.93  (16s)\n"}
+,{"stream_name":"stdout","time":13533.567067483,"data":"05:18:40 [3.75h]   AutoQ-compact-6        val  71.33  test  71.33  (9s)\n"}
+,{"stream_name":"stdout","time":13551.593460305,"data":"05:18:58 [3.76h]   AutoQ-compact-7        val  70.80  test  69.97  (17s)\n"}
+,{"stream_name":"stdout","time":13553.093513937,"data":"05:19:00 [3.76h]   MLP-matched            val  79.60  test  80.91  (1s)\n"}
+,{"stream_name":"stdout","time":13553.09355197,"data":"05:19:00 [3.76h]   calibration T=0.912 ECE 0.0254-\u003e0.0155\n"}
+,{"stream_name":"stdout","time":13571.711111889,"data":"05:19:18 [3.77h]   Fixed-AutoQ-main-ep5   val  71.33  test  73.44  (18s)\n"}
+,{"stream_name":"stdout","time":13607.869269539,"data":"05:19:54 [3.78h]   Fixed-AutoQ-main-ep10  val  69.33  test  69.40  (35s)\n"}
+,{"stream_name":"stdout","time":13620.49436412,"data":"05:20:07 [3.78h]   Fixed-AutoQ-compact-ep5 val  59.07  test  60.02  (12s)\n"}
+,{"stream_name":"stdout","time":13646.089554633,"data":"05:20:33 [3.79h]   Fixed-AutoQ-compact-ep10 val  82.00  test  83.02  (25s)\n"}
+,{"stream_name":"stdout","time":13647.036244935,"data":"05:20:34 [3.79h] seed 8 finished\n"}
+,{"stream_name":"stdout","time":13647.036322548,"data":"05:20:34 [3.79h] ===== seed 9 =====\n"}
+,{"stream_name":"stdout","time":13647.036328813,"data":"05:20:34 [3.79h]   -- QSTAR v2 protocol arm, seed 9\n"}
+,{"stream_name":"stdout","time":13652.07522482,"data":"05:20:39 [3.79h]   QS-Linear test 84.17   QS-MLP8 test 81.54  (2s, 3s)\n"}
+,{"stream_name":"stdout","time":13686.571743839,"data":"05:21:13 [3.80h]   KetGPT-160               val  85.33  test@100  82.57  exact  82.48  (32s)\n"}
+,{"stream_name":"stdout","time":13790.632279769,"data":"05:22:57 [3.83h]   KetGPT-180               val  86.80  test@100  85.00  exact  84.88  (96s)\n"}
+,{"stream_name":"stdout","time":13956.481489529,"data":"05:25:43 [3.87h]   KetGPT-22                val  82.93  test@100  79.92  exact  80.09  (148s)\n"}
+,{"stream_name":"stdout","time":14029.896414299,"data":"05:26:56 [3.89h]   KetGPT-442               val  80.80  test@100  78.11  exact  78.85  (67s)\n"}
+,{"stream_name":"stdout","time":14066.183656785,"data":"05:27:33 [3.90h]   KetGPT-160-shottrain     val  86.67  test@100  84.40  exact  84.44  (34s)\n"}
+,{"stream_name":"stdout","time":14066.183695459,"data":"05:27:33 [3.90h]   KetGPT pool [160, 180, 22, 442]: validation picks #180, test would pick #180\n"}
+,{"stream_name":"stdout","time":14068.082476771,"data":"05:27:35 [3.90h]   Linear                 val  83.47  test  82.45  (1s)\n"}
+,{"stream_name":"stdout","time":14069.511527487,"data":"05:27:36 [3.90h]   MLP-16                 val  83.47  test  80.92  (1s)\n"}
+,{"stream_name":"stdout","time":14075.219284083,"data":"05:27:42 [3.91h]   QTL-q4-L1              val  20.00  test  20.17  (6s)\n"}
+,{"stream_name":"stdout","time":14084.246853626,"data":"05:27:51 [3.91h]   QTL-q4-L2              val  47.60  test  45.99  (9s)\n"}
+,{"stream_name":"stdout","time":14099.766834352,"data":"05:28:06 [3.91h]   QTL-q4-L4              val  39.60  test  40.06  (15s)\n"}
+,{"stream_name":"stdout","time":14108.977194733,"data":"05:28:16 [3.91h]   QTL-q6-L1              val  32.80  test  31.69  (9s)\n"}
+,{"stream_name":"stdout","time":14123.338585463,"data":"05:28:30 [3.92h]   QTL-q6-L2              val  39.33  test  38.28  (14s)\n"}
+,{"stream_name":"stdout","time":14148.36898493,"data":"05:28:55 [3.93h]   QTL-q6-L4              val  42.13  test  43.38  (25s)\n"}
+,{"stream_name":"stdout","time":14162.437963583,"data":"05:29:09 [3.93h]   QTL-q8-L1              val  35.47  test  36.15  (14s)\n"}
+,{"stream_name":"stdout","time":14184.9609721,"data":"05:29:31 [3.94h]   QTL-q8-L2              val  61.60  test  61.36  (22s)\n"}
+,{"stream_name":"stdout","time":14224.293368003,"data":"05:30:11 [3.95h]   QTL-q8-L4              val  32.40  test  32.51  (38s)\n"}
+,{"stream_name":"stdout","time":14268.738611334,"data":"05:30:55 [3.96h]   AutoQ-main-0           val  79.20  test  79.12  (43s)\n"}
+,{"stream_name":"stdout","time":14285.424214952,"data":"05:31:12 [3.96h]   AutoQ-main-1           val  79.60  test  77.93  (16s)\n"}
+,{"stream_name":"stdout","time":14322.658003384,"data":"05:31:49 [3.97h]   AutoQ-main-2           val  76.80  test  75.77  (36s)\n"}
+,{"stream_name":"stdout","time":14342.571095738,"data":"05:32:09 [3.98h]   AutoQ-main-3           val  39.73  test  39.88  (19s)\n"}
+,{"stream_name":"stdout","time":14366.28463384,"data":"05:32:33 [3.99h]   AutoQ-main-4           val  70.40  test  71.03  (23s)\n"}
+,{"stream_name":"stdout","time":14395.905798402,"data":"05:33:02 [3.99h]   AutoQ-main-5           val  70.27  test  68.07  (28s)\n"}
+,{"stream_name":"stdout","time":14426.18424654,"data":"05:33:33 [4.00h]   AutoQ-main-6           val  76.67  test  74.80  (29s)\n"}
+,{"stream_name":"stdout","time":14462.704842987,"data":"05:34:09 [4.01h]   AutoQ-main-7           val  78.53  test  76.53  (35s)\n"}
+,{"stream_name":"stdout","time":14478.166044801,"data":"05:34:25 [4.02h]   AutoQ-compact-0        val  79.20  test  77.89  (15s)\n"}
+,{"stream_name":"stdout","time":14488.985594098,"data":"05:34:36 [4.02h]   AutoQ-compact-1        val  83.33  test  80.72  (10s)\n"}
+,{"stream_name":"stdout","time":14503.25338825,"data":"05:34:50 [4.02h]   AutoQ-compact-2        val  80.40  test  78.99  (14s)\n"}
+,{"stream_name":"stdout","time":14520.765650271,"data":"05:35:07 [4.03h]   AutoQ-compact-3        val  82.53  test  79.27  (17s)\n"}
+,{"stream_name":"stdout","time":14534.073768786,"data":"05:35:21 [4.03h]   AutoQ-compact-4        val  71.60  test  71.80  (13s)\n"}
+,{"stream_name":"stdout","time":14548.110444129,"data":"05:35:35 [4.04h]   AutoQ-compact-5        val  48.67  test  46.63  (13s)\n"}
+,{"stream_name":"stdout","time":14558.971651253,"data":"05:35:45 [4.04h]   AutoQ-compact-6        val  65.33  test  64.56  (10s)\n"}
+,{"stream_name":"stdout","time":14568.629377153,"data":"05:35:55 [4.04h]   AutoQ-compact-7        val  81.07  test  81.18  (9s)\n"}
+,{"stream_name":"stdout","time":14570.07212518,"data":"05:35:57 [4.04h]   MLP-matched            val  81.07  test  79.29  (1s)\n"}
+,{"stream_name":"stdout","time":14570.072163244,"data":"05:35:57 [4.04h]   calibration T=0.887 ECE 0.0152-\u003e0.0105\n"}
+,{"stream_name":"stdout","time":14588.940181433,"data":"05:36:15 [4.05h]   Fixed-AutoQ-main-ep5   val  83.20  test  82.01  (18s)\n"}
+,{"stream_name":"stdout","time":14625.596070774,"data":"05:36:52 [4.06h]   Fixed-AutoQ-main-ep10  val  83.87  test  83.10  (36s)\n"}
+,{"stream_name":"stdout","time":14638.512875361,"data":"05:37:05 [4.06h]   Fixed-AutoQ-compact-ep5 val  78.40  test  77.81  (12s)\n"}
+,{"stream_name":"stdout","time":14664.41160913,"data":"05:37:31 [4.07h]   Fixed-AutoQ-compact-ep10 val  83.33  test  82.22  (25s)\n"}
+,{"stream_name":"stdout","time":14665.356862457,"data":"05:37:32 [4.07h] seed 9 finished\n"}
+,{"stream_name":"stdout","time":14684.202950213,"data":"05:37:51 [4.07h] Grad-CAM done\n"}
+,{"stream_name":"stdout","time":14693.031344322,"data":"05:38:00 [4.08h]   extract 0/244\n"}
+,{"stream_name":"stdout","time":14704.315715843,"data":"05:38:11 [4.08h]   extract 0/153\n"}
+,{"stream_name":"stdout","time":14705.345858651,"data":"05:38:12 [4.08h]   AntsBees seed 0 Linear: 94.77\n"}
+,{"stream_name":"stdout","time":14705.345899155,"data":"05:38:12 [4.08h]   AntsBees seed 0 MLP-16: 94.77\n"}
+,{"stream_name":"stdout","time":14706.610326047,"data":"05:38:13 [4.08h]   AntsBees seed 0 AutoQ-main: 94.12\n"}
+,{"stream_name":"stdout","time":14706.610361156,"data":"05:38:13 [4.08h]   AntsBees seed 1 Linear: 93.46\n"}
+,{"stream_name":"stdout","time":14706.610365647,"data":"05:38:13 [4.08h]   AntsBees seed 1 MLP-16: 94.12\n"}
+,{"stream_name":"stdout","time":14707.946780619,"data":"05:38:14 [4.08h]   AntsBees seed 1 AutoQ-main: 92.16\n"}
+,{"stream_name":"stdout","time":14707.946817421,"data":"05:38:15 [4.08h]   AntsBees seed 2 Linear: 94.77\n"}
+,{"stream_name":"stdout","time":14707.946822038,"data":"05:38:15 [4.08h]   AntsBees seed 2 MLP-16: 94.12\n"}
+,{"stream_name":"stdout","time":14709.259115819,"data":"05:38:16 [4.08h]   AntsBees seed 2 AutoQ-main: 92.16\n"}
+,{"stream_name":"stdout","time":14709.25915464,"data":"05:38:16 [4.08h]   AntsBees seed 3 Linear: 94.77\n"}
+,{"stream_name":"stdout","time":14709.259161551,"data":"05:38:16 [4.08h]   AntsBees seed 3 MLP-16: 94.77\n"}
+,{"stream_name":"stdout","time":14710.58589967,"data":"05:38:17 [4.08h]   AntsBees seed 3 AutoQ-main: 94.12\n"}
+,{"stream_name":"stdout","time":14710.585941166,"data":"05:38:17 [4.08h]   AntsBees seed 4 Linear: 95.42\n"}
+,{"stream_name":"stdout","time":14710.585964849,"data":"05:38:17 [4.08h]   AntsBees seed 4 MLP-16: 94.12\n"}
+,{"stream_name":"stdout","time":14711.915089746,"data":"05:38:18 [4.08h]   AntsBees seed 4 AutoQ-main: 92.16\n"}
+,{"stream_name":"stdout","time":14712.270399399,"data":"05:38:19 [4.08h] analysis written: primary_tests.csv, secondary_arm_tests.csv, secondary_tests.csv, SUMMARY.md\n"}
+,{"stream_name":"stdout","time":14712.270431231,"data":"05:38:19 [4.08h] ALL DONE\n"}
+,{"stream_name":"stderr","time":14718.771783834,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":14718.771821581,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":14718.955298659,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":14718.955325321,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":14719.86322951,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":14720.017642649,"data":"[NbConvertApp] Writing 131498 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":14723.169606273,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":14724.295627806,"data":"[NbConvertApp] Writing 769945 bytes to __results__.html\n"}
+]

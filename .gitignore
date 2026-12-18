@@ -1,0 +1,6 @@
+__pycache__/
+figures/*
+!figures/.gitkeep
+features.pt
+data/
+*.bak*

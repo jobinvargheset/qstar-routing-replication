@@ -1,0 +1,28 @@
+{
+  "upload_type": "software",
+  "title": "Code for: An independent replication of quantum selective routing (QSTAR): no advantage over a matched classical fallback on Fashion-MNIST",
+  "description": "Code, pre-specified design, log of deviations, Kaggle notebooks and all per-seed results of an independent replication of QSTAR version 2 (Rehman, Innan and Shafique, arXiv:2607.21411v2), which reports that KetGPT circuit #160, used as a fallback for low-confidence images, beats a parameter-matched MLP on Fashion-MNIST. The replication uses the authors' settings with 10 seeds, the full 10,000-image test set, circuit choice on validation data, nine pre-specified paired tests with Holm adjustment and equivalence margins, and a secondary arm with randomly searched circuits. It also contains an exact check that circuit #160, which has no two-qubit gate, equals a closed-form classical map. No images are included; the code downloads Fashion-MNIST, the ResNet18 weights and the KetGPT circuits.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "quantum transfer learning",
+    "hybrid quantum-classical neural networks",
+    "selective prediction",
+    "replication",
+    "equivalence testing",
+    "variational quantum circuits",
+    "KetGPT",
+    "Fashion-MNIST"
+  ],
+  "related_identifiers": [
+    {"identifier": "arXiv:2607.21411", "relation": "references", "scheme": "arxiv"}
+  ],
+  "language": "eng"
+}

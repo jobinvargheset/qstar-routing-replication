@@ -1,0 +1,14 @@
+{
+  "id": "jobinvarghese1/p9-xqstar-rerun",
+  "title": "p9 xqstar rerun",
+  "code_file": "xqstar_rerun.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

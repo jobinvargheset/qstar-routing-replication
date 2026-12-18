@@ -1,0 +1,30 @@
+--- xqstar_rerun_original.py	2026-12-17 22:47:01.195678200 +0500
++++ xqstar_rerun.py	2026-12-17 22:47:01.422906400 +0500
+@@ -483,11 +483,26 @@
+                     and KET_FILTER["p_min"] <= p <= KET_FILTER["p_max"] and g <= KET_FILTER["g_max"]]
+         info.update(source="pennylane qml.data.load('ketgpt')", pennylane=qml.__version__, library_size=len(circs))
+     info["eligible"] = len(eligible)
++    if not SMOKE:
++        q8 = {i: v for i, v in shapes.items() if v[0] == KET_FILTER["n_qubits"]}
++        info["n_8qubit"] = len(q8)
++        info["n_8qubit_params_ok"] = sum(KET_FILTER["p_min"] <= p <= KET_FILTER["p_max"] for q, p, g in q8.values())
++        info["n_8qubit_gates_ok"] = sum(g <= KET_FILTER["g_max"] for q, p, g in q8.values())
++        log(f"KetGPT library {len(circs)}: {info['n_8qubit']} with 8 qubits, {info['n_8qubit_params_ok']} of them with "
++            f"{KET_FILTER['p_min']}-{KET_FILTER['p_max']} params, {info['n_8qubit_gates_ok']} with <= {KET_FILTER['g_max']} gates; "
++            f"eligible {len(eligible)}: {sorted(eligible)[:50]}")
+     pool_ids = {}
+     others = [c for c in eligible if c not in KET_IDS]
++    need = N_KET_POOL - len(KET_IDS)
++    take = min(need, len(others))      # fix 17 Dec 2026: the real library has fewer eligible circuits than planned
++    info.update(pool_others_planned=need, pool_others_used=take, pool_others_available=len(others))
++    if take < need:
++        log(f"DEVIATION: only {len(others)} eligible circuits besides #160/#180 (planned {need}); "
++            f"every seed's pool uses all of them: {sorted(others)}")
+     for s in SEEDS:
+         rs = np.random.RandomState(60000 + s)
+-        pool_ids[str(s)] = KET_IDS + [int(c) for c in rs.choice(others, N_KET_POOL - len(KET_IDS), replace=False)]
++        picks = rs.choice(others, take, replace=False) if take else []
++        pool_ids[str(s)] = KET_IDS + [int(c) for c in picks]
+     used = sorted({c for v in pool_ids.values() for c in v})
+     circuits, dropped_all = {}, {}
+     if SMOKE:
