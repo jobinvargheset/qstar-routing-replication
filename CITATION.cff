@@ -4,6 +4,7 @@ title: "Code for: An independent replication of quantum selective routing (QSTAR
 type: software
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25371667"
 authors:
   - family-names: "Varghese"
     given-names: "Jobin"

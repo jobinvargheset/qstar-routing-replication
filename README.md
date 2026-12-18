@@ -1,5 +1,7 @@
 # An independent replication of quantum selective routing (QSTAR): no advantage over a matched classical fallback on Fashion-MNIST
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25371667.svg)](https://doi.org/10.5281/zenodo.25371667)
+
 Code, pre-specified design, Kaggle notebooks and all per-seed results. Author: Jobin Varghese (Villa College). Manuscript submitted.
 
 QSTAR version 2 (Rehman, Innan and Shafique, [arXiv:2607.21411v2](https://arxiv.org/abs/2607.21411v2)) reports that a small circuit from the KetGPT library (#160), used as a fallback for the images a classical classifier is unsure about, is 3.7 to 6.3 percentage points (pp) more accurate on those images than a parameter-matched MLP on Fashion-MNIST. This repository repeats that study with the authors' settings, ten seeds instead of five, the full 10,000-image test set instead of the first 1,000 images, the circuit also chosen on validation data, and nine paired tests with equivalence margins fixed before any result.
